@@ -1,0 +1,17 @@
+[project]
+name = "assignement"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "fastapi>=0.168.4",
+    "groq>=1.7.0",
+    "httpx>=0.29.0",
+    "pydantic>=2.14.4",
+    "pytest>=9.2.0",
+    "python-dotenv>=1.2.4",
+    "rich>=15.0.0",
+    "uvicorn>=0.58.0",
+]

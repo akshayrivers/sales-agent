@@ -1,0 +1,5212 @@
+{
+  "32b5a67146c3dbd8": {
+    "timestamp": 1798025225.0610812,
+    "source": "catalog_fallback",
+    "listings": [
+      {
+        "property_id": "99A-BLR-101",
+        "title": "2 BHK Apartment in Electronic City Phase 1",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Electronic City",
+        "price_inr": 4600000,
+        "price_display": "₹46 Lakh",
+        "bhk": 2,
+        "area_sqft": 1080,
+        "bathrooms": 2,
+        "washroom_notes": "Compact standard washrooms (5x7 ft) with basic ceramic fittings.",
+        "balconies": 1,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "security",
+          "lift",
+          "power backup",
+          "parking"
+        ],
+        "highlights": [
+          "Budget friendly",
+          "Ready to move"
+        ],
+        "description": "Affordable 2 BHK flat in Electronic City near Wipro Gate with compact bathrooms and open parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-electronic-city-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-102",
+        "title": "2 BHK Spacious Flat in Whitefield with Oversized Washrooms",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Whitefield",
+        "price_inr": 5400000,
+        "price_display": "₹54 Lakh",
+        "bhk": 2,
+        "area_sqft": 1240,
+        "bathrooms": 2,
+        "washroom_notes": "Extra-large 8x10 ft master washroom and 7x8 ft guest washroom with separate glass shower cubicles and vanity.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "lift",
+          "security",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Best value in Whitefield",
+          "Cross ventilation"
+        ],
+        "description": "Well-ventilated 2 BHK apartment featuring unusually spacious washrooms with glass shower enclosures, modular kitchen, and covered parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-whitefield-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-103",
+        "title": "1 BHK Studio Apartment in Marathahalli",
+        "transaction_type": "buy",
+        "property_type": "studio",
+        "city": "Bangalore",
+        "locality": "Marathahalli",
+        "price_inr": 3800000,
+        "price_display": "₹38 Lakh",
+        "bhk": 1,
+        "area_sqft": 680,
+        "bathrooms": 1,
+        "washroom_notes": "Spacious attached washroom (7x9 ft) with modern Kohler fittings and wet/dry separation.",
+        "balconies": 1,
+        "furnishing": "furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "power backup",
+          "gym"
+        ],
+        "highlights": [
+          "Cheapest option with large washroom",
+          "Near IT corridor"
+        ],
+        "description": "Compact 1 BHK studio with an oversized luxury-style washroom, wet/dry glass partition, and full furnishing.",
+        "url": "https://www.99acres.com/1-bhk-flats-in-marathahalli-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-104",
+        "title": "3 BHK Corner Residence in Indiranagar",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Indiranagar",
+        "price_inr": 18500000,
+        "price_display": "₹1.85 Cr",
+        "bhk": 3,
+        "area_sqft": 1850,
+        "bathrooms": 3,
+        "washroom_notes": "Three large attached washrooms (8x11 ft master bath with bathtub + twin vanity).",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "gym",
+          "security",
+          "lift",
+          "power backup",
+          "near metro"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good sunlight",
+          "Walking distance to Indiranagar Metro"
+        ],
+        "description": "Bright corner 3 BHK with abundant natural light, cross ventilation, modular kitchen, and three spacious bathrooms.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-indiranagar-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-105",
+        "title": "2 BHK Furnished Flat for Rent in Koramangala 4th Block",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Koramangala",
+        "price_inr": 42000,
+        "price_display": "₹42,000/month",
+        "bhk": 2,
+        "area_sqft": 1200,
+        "bathrooms": 2,
+        "washroom_notes": "Two spacious washrooms (7x9 ft) with geysers and exhaust ventilation.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift",
+          "pet friendly"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Quiet tree-lined street"
+        ],
+        "description": "Fully furnished 2 BHK in Koramangala 4th Block with modular kitchen, spacious bathrooms, and quiet residential surroundings.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-koramangala-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-201",
+        "title": "2 BHK Sea-Breeze Apartment in Andheri West",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Andheri",
+        "price_inr": 21500000,
+        "price_display": "₹2.15 Cr",
+        "bhk": 2,
+        "area_sqft": 960,
+        "bathrooms": 2,
+        "washroom_notes": "Standard Mumbai-sized washrooms (5x6.5 ft).",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "near metro",
+          "gym"
+        ],
+        "highlights": [
+          "Near DN Nagar Metro",
+          "Gated society"
+        ],
+        "description": "Well-maintained 2 BHK in Andheri West close to metro and schools.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-andheri-west-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-202",
+        "title": "2 BHK Luxury-Bath Residence in Powai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Powai",
+        "price_inr": 19500000,
+        "price_display": "₹1.95 Cr",
+        "bhk": 2,
+        "area_sqft": 1120,
+        "bathrooms": 2,
+        "washroom_notes": "Unusually large master washroom (8x10 ft) with marble finish and walk-in shower.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "swimming pool",
+          "gym",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Park facing",
+          "Lake view"
+        ],
+        "description": "Park-facing 2 BHK in Hiranandani Powai with oversized marble washrooms, modular kitchen, and full club amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-powai-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-DEL-251",
+        "title": "3 BHK Builder Floor in Saket, South Delhi",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Delhi",
+        "locality": "Saket",
+        "price_inr": 22500000,
+        "price_display": "₹2.25 Cr",
+        "bhk": 3,
+        "area_sqft": 1800,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9 ft) with Jaguar fittings and geysers.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Near Saket Metro",
+          "Large washrooms",
+          "Park facing"
+        ],
+        "description": "Newly built 3 BHK floor in Saket facing a neighborhood park with wide balconies and spacious washrooms.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-saket-delhi-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-NOI-301",
+        "title": "2 BHK Budget Apartment in Noida Sector 62",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Noida",
+        "locality": "Sector 62",
+        "price_inr": 4900000,
+        "price_display": "₹49 Lakh",
+        "bhk": 2,
+        "area_sqft": 1150,
+        "bathrooms": 2,
+        "washroom_notes": "Large washrooms (7.5x9 ft) with anti-skid tiles and separate dry area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "parking",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Affordable",
+          "5 min from Sector 62 Metro"
+        ],
+        "description": "Value-for-money 2 BHK in Noida Sector 62 featuring spacious washrooms, good sunlight, and metro connectivity.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-sector-62-noida-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-GUR-401",
+        "title": "3 BHK Independent Floor in DLF Phase 4, Gurgaon",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Gurgaon",
+        "locality": "DLF Phase",
+        "price_inr": 24000000,
+        "price_display": "₹2.40 Cr",
+        "bhk": 3,
+        "area_sqft": 2100,
+        "bathrooms": 3,
+        "washroom_notes": "Three expansive designer washrooms (9x11 ft) with jacuzzi in master suite.",
+        "balconies": 3,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "park facing"
+        ],
+        "highlights": [
+          "Huge washrooms",
+          "Quiet lane",
+          "Modular kitchen"
+        ],
+        "description": "Builder floor in DLF Phase 4 with expansive designer bathrooms, Italian marble flooring, and 2 covered car parks.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-dlf-phase-4-gurgaon-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-501",
+        "title": "2 BHK Apartment for Rent in Baner, Pune",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Baner",
+        "price_inr": 26000,
+        "price_display": "₹26,000/month",
+        "bhk": 2,
+        "area_sqft": 1100,
+        "bathrooms": 2,
+        "washroom_notes": "Generous 7x9 ft washrooms with solar water heater.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "gated community"
+        ],
+        "highlights": [
+          "Cheapest 2 BHK rent with spacious washrooms",
+          "Gated community"
+        ],
+        "description": "Well-kept 2 BHK for rent in Baner with spacious washrooms, modular kitchen, and full society amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-baner-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-502",
+        "title": "2 BHK Semi-Furnished Flat in Wakad, Pune",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Wakad",
+        "price_inr": 5900000,
+        "price_display": "₹59 Lakh",
+        "bhk": 2,
+        "area_sqft": 1090,
+        "bathrooms": 2,
+        "washroom_notes": "Well-planned 7x8.5 ft washrooms with exhaust and dry balcony.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "covered parking",
+          "security",
+          "lift",
+          "gated community"
+        ],
+        "highlights": [
+          "Under 60 Lakh",
+          "Near Hinjewadi IT Park"
+        ],
+        "description": "Semi-furnished 2 BHK in Wakad close to IT hub with modular kitchen and spacious bathrooms.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-wakad-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-HYD-601",
+        "title": "3 BHK High-Rise Flat in Gachibowli, Hyderabad",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Hyderabad",
+        "locality": "Gachibowli",
+        "price_inr": 11500000,
+        "price_display": "₹1.15 Cr",
+        "bhk": 3,
+        "area_sqft": 1720,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9.5 ft) with Grohe sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "power backup",
+          "gated community"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good ventilation",
+          "Near Financial District"
+        ],
+        "description": "East-facing 3 BHK in Gachibowli with spacious washrooms, wide balconies, and clubhouse access.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-gachibowli-hyderabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-CHE-701",
+        "title": "2 BHK Apartment in OMR Thoraipakkam, Chennai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Chennai",
+        "locality": "Thoraipakkam",
+        "price_inr": 5600000,
+        "price_display": "₹56 Lakh",
+        "bhk": 2,
+        "area_sqft": 1140,
+        "bathrooms": 2,
+        "washroom_notes": "Large ventilated washrooms (7x9 ft) with wet/dry partition.",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift"
+        ],
+        "highlights": [
+          "Near IT Corridor",
+          "Good sunlight"
+        ],
+        "description": "Bright 2 BHK apartment on OMR with spacious bathrooms and covered car parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-thoraipakkam-chennai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-JAI-801",
+        "title": "3 BHK Pet-Friendly Independent House for Rent in Vaishali Nagar, Jaipur",
+        "transaction_type": "rent",
+        "property_type": "independent_house",
+        "city": "Jaipur",
+        "locality": "Vaishali Nagar",
+        "price_inr": 31000,
+        "price_display": "₹31,000/month",
+        "bhk": 3,
+        "area_sqft": 1650,
+        "bathrooms": 3,
+        "washroom_notes": "Three large washrooms (8x9 ft) with natural ventilation.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "pet friendly",
+          "covered parking",
+          "security",
+          "balcony"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Private lawn"
+        ],
+        "description": "Spacious 3 BHK independent house in Vaishali Nagar, Jaipur with balcony, private lawn, and pet-friendly policy.",
+        "url": "https://www.99acres.com/3-bhk-independent-house-for-rent-in-vaishali-nagar-jaipur-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-AMD-901",
+        "title": "4 BHK Villa with Garden in Bopal, Ahmedabad",
+        "transaction_type": "buy",
+        "property_type": "villa",
+        "city": "Ahmedabad",
+        "locality": "Bopal",
+        "price_inr": 16500000,
+        "price_display": "₹1.65 Cr",
+        "bhk": 4,
+        "area_sqft": 2600,
+        "bathrooms": 4,
+        "washroom_notes": "Four oversized washrooms (8x10 ft) with walk-in shower and dressing area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "garden",
+          "covered parking",
+          "security",
+          "gated community",
+          "gym"
+        ],
+        "highlights": [
+          "Private garden",
+          "4 large washrooms",
+          "Gated villa society"
+        ],
+        "description": "Luxury 4 BHK villa in Bopal with landscaped private garden, 4 spacious washrooms, and modular kitchen.",
+        "url": "https://www.99acres.com/4-bhk-villa-in-bopal-ahmedabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-KOL-951",
+        "title": "2 BHK Apartment in New Town, Kolkata",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Kolkata",
+        "locality": "New Town",
+        "price_inr": 4400000,
+        "price_display": "₹44 Lakh",
+        "bhk": 2,
+        "area_sqft": 1020,
+        "bathrooms": 2,
+        "washroom_notes": "Spacious 7x8.5 ft washrooms with modern sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "near metro",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Affordable",
+          "Near New Town Metro"
+        ],
+        "description": "2 BHK flat in New Town Action Area II close to metro with spacious washrooms and good ventilation.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-new-town-kolkata-ffid",
+        "source": "catalog_fallback"
+      }
+    ]
+  },
+  "fff29831c02e4197": {
+    "timestamp": 1798025225.072852,
+    "source": "catalog_fallback",
+    "listings": [
+      {
+        "property_id": "99A-BLR-101",
+        "title": "2 BHK Apartment in Electronic City Phase 1",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Electronic City",
+        "price_inr": 4600000,
+        "price_display": "₹46 Lakh",
+        "bhk": 2,
+        "area_sqft": 1080,
+        "bathrooms": 2,
+        "washroom_notes": "Compact standard washrooms (5x7 ft) with basic ceramic fittings.",
+        "balconies": 1,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "security",
+          "lift",
+          "power backup",
+          "parking"
+        ],
+        "highlights": [
+          "Budget friendly",
+          "Ready to move"
+        ],
+        "description": "Affordable 2 BHK flat in Electronic City near Wipro Gate with compact bathrooms and open parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-electronic-city-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-102",
+        "title": "2 BHK Spacious Flat in Whitefield with Oversized Washrooms",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Whitefield",
+        "price_inr": 5400000,
+        "price_display": "₹54 Lakh",
+        "bhk": 2,
+        "area_sqft": 1240,
+        "bathrooms": 2,
+        "washroom_notes": "Extra-large 8x10 ft master washroom and 7x8 ft guest washroom with separate glass shower cubicles and vanity.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "lift",
+          "security",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Best value in Whitefield",
+          "Cross ventilation"
+        ],
+        "description": "Well-ventilated 2 BHK apartment featuring unusually spacious washrooms with glass shower enclosures, modular kitchen, and covered parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-whitefield-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-103",
+        "title": "1 BHK Studio Apartment in Marathahalli",
+        "transaction_type": "buy",
+        "property_type": "studio",
+        "city": "Bangalore",
+        "locality": "Marathahalli",
+        "price_inr": 3800000,
+        "price_display": "₹38 Lakh",
+        "bhk": 1,
+        "area_sqft": 680,
+        "bathrooms": 1,
+        "washroom_notes": "Spacious attached washroom (7x9 ft) with modern Kohler fittings and wet/dry separation.",
+        "balconies": 1,
+        "furnishing": "furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "power backup",
+          "gym"
+        ],
+        "highlights": [
+          "Cheapest option with large washroom",
+          "Near IT corridor"
+        ],
+        "description": "Compact 1 BHK studio with an oversized luxury-style washroom, wet/dry glass partition, and full furnishing.",
+        "url": "https://www.99acres.com/1-bhk-flats-in-marathahalli-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-104",
+        "title": "3 BHK Corner Residence in Indiranagar",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Indiranagar",
+        "price_inr": 18500000,
+        "price_display": "₹1.85 Cr",
+        "bhk": 3,
+        "area_sqft": 1850,
+        "bathrooms": 3,
+        "washroom_notes": "Three large attached washrooms (8x11 ft master bath with bathtub + twin vanity).",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "gym",
+          "security",
+          "lift",
+          "power backup",
+          "near metro"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good sunlight",
+          "Walking distance to Indiranagar Metro"
+        ],
+        "description": "Bright corner 3 BHK with abundant natural light, cross ventilation, modular kitchen, and three spacious bathrooms.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-indiranagar-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-105",
+        "title": "2 BHK Furnished Flat for Rent in Koramangala 4th Block",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Koramangala",
+        "price_inr": 42000,
+        "price_display": "₹42,000/month",
+        "bhk": 2,
+        "area_sqft": 1200,
+        "bathrooms": 2,
+        "washroom_notes": "Two spacious washrooms (7x9 ft) with geysers and exhaust ventilation.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift",
+          "pet friendly"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Quiet tree-lined street"
+        ],
+        "description": "Fully furnished 2 BHK in Koramangala 4th Block with modular kitchen, spacious bathrooms, and quiet residential surroundings.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-koramangala-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-201",
+        "title": "2 BHK Sea-Breeze Apartment in Andheri West",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Andheri",
+        "price_inr": 21500000,
+        "price_display": "₹2.15 Cr",
+        "bhk": 2,
+        "area_sqft": 960,
+        "bathrooms": 2,
+        "washroom_notes": "Standard Mumbai-sized washrooms (5x6.5 ft).",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "near metro",
+          "gym"
+        ],
+        "highlights": [
+          "Near DN Nagar Metro",
+          "Gated society"
+        ],
+        "description": "Well-maintained 2 BHK in Andheri West close to metro and schools.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-andheri-west-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-202",
+        "title": "2 BHK Luxury-Bath Residence in Powai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Powai",
+        "price_inr": 19500000,
+        "price_display": "₹1.95 Cr",
+        "bhk": 2,
+        "area_sqft": 1120,
+        "bathrooms": 2,
+        "washroom_notes": "Unusually large master washroom (8x10 ft) with marble finish and walk-in shower.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "swimming pool",
+          "gym",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Park facing",
+          "Lake view"
+        ],
+        "description": "Park-facing 2 BHK in Hiranandani Powai with oversized marble washrooms, modular kitchen, and full club amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-powai-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-DEL-251",
+        "title": "3 BHK Builder Floor in Saket, South Delhi",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Delhi",
+        "locality": "Saket",
+        "price_inr": 22500000,
+        "price_display": "₹2.25 Cr",
+        "bhk": 3,
+        "area_sqft": 1800,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9 ft) with Jaguar fittings and geysers.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Near Saket Metro",
+          "Large washrooms",
+          "Park facing"
+        ],
+        "description": "Newly built 3 BHK floor in Saket facing a neighborhood park with wide balconies and spacious washrooms.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-saket-delhi-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-NOI-301",
+        "title": "2 BHK Budget Apartment in Noida Sector 62",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Noida",
+        "locality": "Sector 62",
+        "price_inr": 4900000,
+        "price_display": "₹49 Lakh",
+        "bhk": 2,
+        "area_sqft": 1150,
+        "bathrooms": 2,
+        "washroom_notes": "Large washrooms (7.5x9 ft) with anti-skid tiles and separate dry area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "parking",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Affordable",
+          "5 min from Sector 62 Metro"
+        ],
+        "description": "Value-for-money 2 BHK in Noida Sector 62 featuring spacious washrooms, good sunlight, and metro connectivity.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-sector-62-noida-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-GUR-401",
+        "title": "3 BHK Independent Floor in DLF Phase 4, Gurgaon",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Gurgaon",
+        "locality": "DLF Phase",
+        "price_inr": 24000000,
+        "price_display": "₹2.40 Cr",
+        "bhk": 3,
+        "area_sqft": 2100,
+        "bathrooms": 3,
+        "washroom_notes": "Three expansive designer washrooms (9x11 ft) with jacuzzi in master suite.",
+        "balconies": 3,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "park facing"
+        ],
+        "highlights": [
+          "Huge washrooms",
+          "Quiet lane",
+          "Modular kitchen"
+        ],
+        "description": "Builder floor in DLF Phase 4 with expansive designer bathrooms, Italian marble flooring, and 2 covered car parks.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-dlf-phase-4-gurgaon-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-501",
+        "title": "2 BHK Apartment for Rent in Baner, Pune",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Baner",
+        "price_inr": 26000,
+        "price_display": "₹26,000/month",
+        "bhk": 2,
+        "area_sqft": 1100,
+        "bathrooms": 2,
+        "washroom_notes": "Generous 7x9 ft washrooms with solar water heater.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "gated community"
+        ],
+        "highlights": [
+          "Cheapest 2 BHK rent with spacious washrooms",
+          "Gated community"
+        ],
+        "description": "Well-kept 2 BHK for rent in Baner with spacious washrooms, modular kitchen, and full society amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-baner-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-502",
+        "title": "2 BHK Semi-Furnished Flat in Wakad, Pune",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Wakad",
+        "price_inr": 5900000,
+        "price_display": "₹59 Lakh",
+        "bhk": 2,
+        "area_sqft": 1090,
+        "bathrooms": 2,
+        "washroom_notes": "Well-planned 7x8.5 ft washrooms with exhaust and dry balcony.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "covered parking",
+          "security",
+          "lift",
+          "gated community"
+        ],
+        "highlights": [
+          "Under 60 Lakh",
+          "Near Hinjewadi IT Park"
+        ],
+        "description": "Semi-furnished 2 BHK in Wakad close to IT hub with modular kitchen and spacious bathrooms.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-wakad-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-HYD-601",
+        "title": "3 BHK High-Rise Flat in Gachibowli, Hyderabad",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Hyderabad",
+        "locality": "Gachibowli",
+        "price_inr": 11500000,
+        "price_display": "₹1.15 Cr",
+        "bhk": 3,
+        "area_sqft": 1720,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9.5 ft) with Grohe sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "power backup",
+          "gated community"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good ventilation",
+          "Near Financial District"
+        ],
+        "description": "East-facing 3 BHK in Gachibowli with spacious washrooms, wide balconies, and clubhouse access.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-gachibowli-hyderabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-CHE-701",
+        "title": "2 BHK Apartment in OMR Thoraipakkam, Chennai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Chennai",
+        "locality": "Thoraipakkam",
+        "price_inr": 5600000,
+        "price_display": "₹56 Lakh",
+        "bhk": 2,
+        "area_sqft": 1140,
+        "bathrooms": 2,
+        "washroom_notes": "Large ventilated washrooms (7x9 ft) with wet/dry partition.",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift"
+        ],
+        "highlights": [
+          "Near IT Corridor",
+          "Good sunlight"
+        ],
+        "description": "Bright 2 BHK apartment on OMR with spacious bathrooms and covered car parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-thoraipakkam-chennai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-JAI-801",
+        "title": "3 BHK Pet-Friendly Independent House for Rent in Vaishali Nagar, Jaipur",
+        "transaction_type": "rent",
+        "property_type": "independent_house",
+        "city": "Jaipur",
+        "locality": "Vaishali Nagar",
+        "price_inr": 31000,
+        "price_display": "₹31,000/month",
+        "bhk": 3,
+        "area_sqft": 1650,
+        "bathrooms": 3,
+        "washroom_notes": "Three large washrooms (8x9 ft) with natural ventilation.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "pet friendly",
+          "covered parking",
+          "security",
+          "balcony"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Private lawn"
+        ],
+        "description": "Spacious 3 BHK independent house in Vaishali Nagar, Jaipur with balcony, private lawn, and pet-friendly policy.",
+        "url": "https://www.99acres.com/3-bhk-independent-house-for-rent-in-vaishali-nagar-jaipur-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-AMD-901",
+        "title": "4 BHK Villa with Garden in Bopal, Ahmedabad",
+        "transaction_type": "buy",
+        "property_type": "villa",
+        "city": "Ahmedabad",
+        "locality": "Bopal",
+        "price_inr": 16500000,
+        "price_display": "₹1.65 Cr",
+        "bhk": 4,
+        "area_sqft": 2600,
+        "bathrooms": 4,
+        "washroom_notes": "Four oversized washrooms (8x10 ft) with walk-in shower and dressing area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "garden",
+          "covered parking",
+          "security",
+          "gated community",
+          "gym"
+        ],
+        "highlights": [
+          "Private garden",
+          "4 large washrooms",
+          "Gated villa society"
+        ],
+        "description": "Luxury 4 BHK villa in Bopal with landscaped private garden, 4 spacious washrooms, and modular kitchen.",
+        "url": "https://www.99acres.com/4-bhk-villa-in-bopal-ahmedabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-KOL-951",
+        "title": "2 BHK Apartment in New Town, Kolkata",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Kolkata",
+        "locality": "New Town",
+        "price_inr": 4400000,
+        "price_display": "₹44 Lakh",
+        "bhk": 2,
+        "area_sqft": 1020,
+        "bathrooms": 2,
+        "washroom_notes": "Spacious 7x8.5 ft washrooms with modern sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "near metro",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Affordable",
+          "Near New Town Metro"
+        ],
+        "description": "2 BHK flat in New Town Action Area II close to metro with spacious washrooms and good ventilation.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-new-town-kolkata-ffid",
+        "source": "catalog_fallback"
+      }
+    ]
+  },
+  "1f663d6c1aa2bcd2": {
+    "timestamp": 1798025225.081496,
+    "source": "catalog_fallback",
+    "listings": [
+      {
+        "property_id": "99A-BLR-101",
+        "title": "2 BHK Apartment in Electronic City Phase 1",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Electronic City",
+        "price_inr": 4600000,
+        "price_display": "₹46 Lakh",
+        "bhk": 2,
+        "area_sqft": 1080,
+        "bathrooms": 2,
+        "washroom_notes": "Compact standard washrooms (5x7 ft) with basic ceramic fittings.",
+        "balconies": 1,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "security",
+          "lift",
+          "power backup",
+          "parking"
+        ],
+        "highlights": [
+          "Budget friendly",
+          "Ready to move"
+        ],
+        "description": "Affordable 2 BHK flat in Electronic City near Wipro Gate with compact bathrooms and open parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-electronic-city-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-102",
+        "title": "2 BHK Spacious Flat in Whitefield with Oversized Washrooms",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Whitefield",
+        "price_inr": 5400000,
+        "price_display": "₹54 Lakh",
+        "bhk": 2,
+        "area_sqft": 1240,
+        "bathrooms": 2,
+        "washroom_notes": "Extra-large 8x10 ft master washroom and 7x8 ft guest washroom with separate glass shower cubicles and vanity.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "lift",
+          "security",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Best value in Whitefield",
+          "Cross ventilation"
+        ],
+        "description": "Well-ventilated 2 BHK apartment featuring unusually spacious washrooms with glass shower enclosures, modular kitchen, and covered parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-whitefield-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-103",
+        "title": "1 BHK Studio Apartment in Marathahalli",
+        "transaction_type": "buy",
+        "property_type": "studio",
+        "city": "Bangalore",
+        "locality": "Marathahalli",
+        "price_inr": 3800000,
+        "price_display": "₹38 Lakh",
+        "bhk": 1,
+        "area_sqft": 680,
+        "bathrooms": 1,
+        "washroom_notes": "Spacious attached washroom (7x9 ft) with modern Kohler fittings and wet/dry separation.",
+        "balconies": 1,
+        "furnishing": "furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "power backup",
+          "gym"
+        ],
+        "highlights": [
+          "Cheapest option with large washroom",
+          "Near IT corridor"
+        ],
+        "description": "Compact 1 BHK studio with an oversized luxury-style washroom, wet/dry glass partition, and full furnishing.",
+        "url": "https://www.99acres.com/1-bhk-flats-in-marathahalli-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-104",
+        "title": "3 BHK Corner Residence in Indiranagar",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Indiranagar",
+        "price_inr": 18500000,
+        "price_display": "₹1.85 Cr",
+        "bhk": 3,
+        "area_sqft": 1850,
+        "bathrooms": 3,
+        "washroom_notes": "Three large attached washrooms (8x11 ft master bath with bathtub + twin vanity).",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "gym",
+          "security",
+          "lift",
+          "power backup",
+          "near metro"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good sunlight",
+          "Walking distance to Indiranagar Metro"
+        ],
+        "description": "Bright corner 3 BHK with abundant natural light, cross ventilation, modular kitchen, and three spacious bathrooms.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-indiranagar-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-105",
+        "title": "2 BHK Furnished Flat for Rent in Koramangala 4th Block",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Koramangala",
+        "price_inr": 42000,
+        "price_display": "₹42,000/month",
+        "bhk": 2,
+        "area_sqft": 1200,
+        "bathrooms": 2,
+        "washroom_notes": "Two spacious washrooms (7x9 ft) with geysers and exhaust ventilation.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift",
+          "pet friendly"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Quiet tree-lined street"
+        ],
+        "description": "Fully furnished 2 BHK in Koramangala 4th Block with modular kitchen, spacious bathrooms, and quiet residential surroundings.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-koramangala-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-201",
+        "title": "2 BHK Sea-Breeze Apartment in Andheri West",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Andheri",
+        "price_inr": 21500000,
+        "price_display": "₹2.15 Cr",
+        "bhk": 2,
+        "area_sqft": 960,
+        "bathrooms": 2,
+        "washroom_notes": "Standard Mumbai-sized washrooms (5x6.5 ft).",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "near metro",
+          "gym"
+        ],
+        "highlights": [
+          "Near DN Nagar Metro",
+          "Gated society"
+        ],
+        "description": "Well-maintained 2 BHK in Andheri West close to metro and schools.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-andheri-west-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-202",
+        "title": "2 BHK Luxury-Bath Residence in Powai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Powai",
+        "price_inr": 19500000,
+        "price_display": "₹1.95 Cr",
+        "bhk": 2,
+        "area_sqft": 1120,
+        "bathrooms": 2,
+        "washroom_notes": "Unusually large master washroom (8x10 ft) with marble finish and walk-in shower.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "swimming pool",
+          "gym",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Park facing",
+          "Lake view"
+        ],
+        "description": "Park-facing 2 BHK in Hiranandani Powai with oversized marble washrooms, modular kitchen, and full club amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-powai-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-DEL-251",
+        "title": "3 BHK Builder Floor in Saket, South Delhi",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Delhi",
+        "locality": "Saket",
+        "price_inr": 22500000,
+        "price_display": "₹2.25 Cr",
+        "bhk": 3,
+        "area_sqft": 1800,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9 ft) with Jaguar fittings and geysers.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Near Saket Metro",
+          "Large washrooms",
+          "Park facing"
+        ],
+        "description": "Newly built 3 BHK floor in Saket facing a neighborhood park with wide balconies and spacious washrooms.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-saket-delhi-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-NOI-301",
+        "title": "2 BHK Budget Apartment in Noida Sector 62",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Noida",
+        "locality": "Sector 62",
+        "price_inr": 4900000,
+        "price_display": "₹49 Lakh",
+        "bhk": 2,
+        "area_sqft": 1150,
+        "bathrooms": 2,
+        "washroom_notes": "Large washrooms (7.5x9 ft) with anti-skid tiles and separate dry area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "parking",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Affordable",
+          "5 min from Sector 62 Metro"
+        ],
+        "description": "Value-for-money 2 BHK in Noida Sector 62 featuring spacious washrooms, good sunlight, and metro connectivity.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-sector-62-noida-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-GUR-401",
+        "title": "3 BHK Independent Floor in DLF Phase 4, Gurgaon",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Gurgaon",
+        "locality": "DLF Phase",
+        "price_inr": 24000000,
+        "price_display": "₹2.40 Cr",
+        "bhk": 3,
+        "area_sqft": 2100,
+        "bathrooms": 3,
+        "washroom_notes": "Three expansive designer washrooms (9x11 ft) with jacuzzi in master suite.",
+        "balconies": 3,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "park facing"
+        ],
+        "highlights": [
+          "Huge washrooms",
+          "Quiet lane",
+          "Modular kitchen"
+        ],
+        "description": "Builder floor in DLF Phase 4 with expansive designer bathrooms, Italian marble flooring, and 2 covered car parks.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-dlf-phase-4-gurgaon-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-501",
+        "title": "2 BHK Apartment for Rent in Baner, Pune",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Baner",
+        "price_inr": 26000,
+        "price_display": "₹26,000/month",
+        "bhk": 2,
+        "area_sqft": 1100,
+        "bathrooms": 2,
+        "washroom_notes": "Generous 7x9 ft washrooms with solar water heater.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "gated community"
+        ],
+        "highlights": [
+          "Cheapest 2 BHK rent with spacious washrooms",
+          "Gated community"
+        ],
+        "description": "Well-kept 2 BHK for rent in Baner with spacious washrooms, modular kitchen, and full society amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-baner-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-502",
+        "title": "2 BHK Semi-Furnished Flat in Wakad, Pune",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Wakad",
+        "price_inr": 5900000,
+        "price_display": "₹59 Lakh",
+        "bhk": 2,
+        "area_sqft": 1090,
+        "bathrooms": 2,
+        "washroom_notes": "Well-planned 7x8.5 ft washrooms with exhaust and dry balcony.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "covered parking",
+          "security",
+          "lift",
+          "gated community"
+        ],
+        "highlights": [
+          "Under 60 Lakh",
+          "Near Hinjewadi IT Park"
+        ],
+        "description": "Semi-furnished 2 BHK in Wakad close to IT hub with modular kitchen and spacious bathrooms.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-wakad-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-HYD-601",
+        "title": "3 BHK High-Rise Flat in Gachibowli, Hyderabad",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Hyderabad",
+        "locality": "Gachibowli",
+        "price_inr": 11500000,
+        "price_display": "₹1.15 Cr",
+        "bhk": 3,
+        "area_sqft": 1720,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9.5 ft) with Grohe sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "power backup",
+          "gated community"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good ventilation",
+          "Near Financial District"
+        ],
+        "description": "East-facing 3 BHK in Gachibowli with spacious washrooms, wide balconies, and clubhouse access.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-gachibowli-hyderabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-CHE-701",
+        "title": "2 BHK Apartment in OMR Thoraipakkam, Chennai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Chennai",
+        "locality": "Thoraipakkam",
+        "price_inr": 5600000,
+        "price_display": "₹56 Lakh",
+        "bhk": 2,
+        "area_sqft": 1140,
+        "bathrooms": 2,
+        "washroom_notes": "Large ventilated washrooms (7x9 ft) with wet/dry partition.",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift"
+        ],
+        "highlights": [
+          "Near IT Corridor",
+          "Good sunlight"
+        ],
+        "description": "Bright 2 BHK apartment on OMR with spacious bathrooms and covered car parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-thoraipakkam-chennai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-JAI-801",
+        "title": "3 BHK Pet-Friendly Independent House for Rent in Vaishali Nagar, Jaipur",
+        "transaction_type": "rent",
+        "property_type": "independent_house",
+        "city": "Jaipur",
+        "locality": "Vaishali Nagar",
+        "price_inr": 31000,
+        "price_display": "₹31,000/month",
+        "bhk": 3,
+        "area_sqft": 1650,
+        "bathrooms": 3,
+        "washroom_notes": "Three large washrooms (8x9 ft) with natural ventilation.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "pet friendly",
+          "covered parking",
+          "security",
+          "balcony"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Private lawn"
+        ],
+        "description": "Spacious 3 BHK independent house in Vaishali Nagar, Jaipur with balcony, private lawn, and pet-friendly policy.",
+        "url": "https://www.99acres.com/3-bhk-independent-house-for-rent-in-vaishali-nagar-jaipur-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-AMD-901",
+        "title": "4 BHK Villa with Garden in Bopal, Ahmedabad",
+        "transaction_type": "buy",
+        "property_type": "villa",
+        "city": "Ahmedabad",
+        "locality": "Bopal",
+        "price_inr": 16500000,
+        "price_display": "₹1.65 Cr",
+        "bhk": 4,
+        "area_sqft": 2600,
+        "bathrooms": 4,
+        "washroom_notes": "Four oversized washrooms (8x10 ft) with walk-in shower and dressing area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "garden",
+          "covered parking",
+          "security",
+          "gated community",
+          "gym"
+        ],
+        "highlights": [
+          "Private garden",
+          "4 large washrooms",
+          "Gated villa society"
+        ],
+        "description": "Luxury 4 BHK villa in Bopal with landscaped private garden, 4 spacious washrooms, and modular kitchen.",
+        "url": "https://www.99acres.com/4-bhk-villa-in-bopal-ahmedabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-KOL-951",
+        "title": "2 BHK Apartment in New Town, Kolkata",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Kolkata",
+        "locality": "New Town",
+        "price_inr": 4400000,
+        "price_display": "₹44 Lakh",
+        "bhk": 2,
+        "area_sqft": 1020,
+        "bathrooms": 2,
+        "washroom_notes": "Spacious 7x8.5 ft washrooms with modern sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "near metro",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Affordable",
+          "Near New Town Metro"
+        ],
+        "description": "2 BHK flat in New Town Action Area II close to metro with spacious washrooms and good ventilation.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-new-town-kolkata-ffid",
+        "source": "catalog_fallback"
+      }
+    ]
+  },
+  "a6fb5b436898ac5c": {
+    "timestamp": 1798025225.089887,
+    "source": "catalog_fallback",
+    "listings": [
+      {
+        "property_id": "99A-BLR-101",
+        "title": "2 BHK Apartment in Electronic City Phase 1",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Electronic City",
+        "price_inr": 4600000,
+        "price_display": "₹46 Lakh",
+        "bhk": 2,
+        "area_sqft": 1080,
+        "bathrooms": 2,
+        "washroom_notes": "Compact standard washrooms (5x7 ft) with basic ceramic fittings.",
+        "balconies": 1,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "security",
+          "lift",
+          "power backup",
+          "parking"
+        ],
+        "highlights": [
+          "Budget friendly",
+          "Ready to move"
+        ],
+        "description": "Affordable 2 BHK flat in Electronic City near Wipro Gate with compact bathrooms and open parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-electronic-city-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-102",
+        "title": "2 BHK Spacious Flat in Whitefield with Oversized Washrooms",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Whitefield",
+        "price_inr": 5400000,
+        "price_display": "₹54 Lakh",
+        "bhk": 2,
+        "area_sqft": 1240,
+        "bathrooms": 2,
+        "washroom_notes": "Extra-large 8x10 ft master washroom and 7x8 ft guest washroom with separate glass shower cubicles and vanity.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "lift",
+          "security",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Best value in Whitefield",
+          "Cross ventilation"
+        ],
+        "description": "Well-ventilated 2 BHK apartment featuring unusually spacious washrooms with glass shower enclosures, modular kitchen, and covered parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-whitefield-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-103",
+        "title": "1 BHK Studio Apartment in Marathahalli",
+        "transaction_type": "buy",
+        "property_type": "studio",
+        "city": "Bangalore",
+        "locality": "Marathahalli",
+        "price_inr": 3800000,
+        "price_display": "₹38 Lakh",
+        "bhk": 1,
+        "area_sqft": 680,
+        "bathrooms": 1,
+        "washroom_notes": "Spacious attached washroom (7x9 ft) with modern Kohler fittings and wet/dry separation.",
+        "balconies": 1,
+        "furnishing": "furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "power backup",
+          "gym"
+        ],
+        "highlights": [
+          "Cheapest option with large washroom",
+          "Near IT corridor"
+        ],
+        "description": "Compact 1 BHK studio with an oversized luxury-style washroom, wet/dry glass partition, and full furnishing.",
+        "url": "https://www.99acres.com/1-bhk-flats-in-marathahalli-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-104",
+        "title": "3 BHK Corner Residence in Indiranagar",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Indiranagar",
+        "price_inr": 18500000,
+        "price_display": "₹1.85 Cr",
+        "bhk": 3,
+        "area_sqft": 1850,
+        "bathrooms": 3,
+        "washroom_notes": "Three large attached washrooms (8x11 ft master bath with bathtub + twin vanity).",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "gym",
+          "security",
+          "lift",
+          "power backup",
+          "near metro"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good sunlight",
+          "Walking distance to Indiranagar Metro"
+        ],
+        "description": "Bright corner 3 BHK with abundant natural light, cross ventilation, modular kitchen, and three spacious bathrooms.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-indiranagar-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-105",
+        "title": "2 BHK Furnished Flat for Rent in Koramangala 4th Block",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Koramangala",
+        "price_inr": 42000,
+        "price_display": "₹42,000/month",
+        "bhk": 2,
+        "area_sqft": 1200,
+        "bathrooms": 2,
+        "washroom_notes": "Two spacious washrooms (7x9 ft) with geysers and exhaust ventilation.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift",
+          "pet friendly"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Quiet tree-lined street"
+        ],
+        "description": "Fully furnished 2 BHK in Koramangala 4th Block with modular kitchen, spacious bathrooms, and quiet residential surroundings.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-koramangala-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-201",
+        "title": "2 BHK Sea-Breeze Apartment in Andheri West",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Andheri",
+        "price_inr": 21500000,
+        "price_display": "₹2.15 Cr",
+        "bhk": 2,
+        "area_sqft": 960,
+        "bathrooms": 2,
+        "washroom_notes": "Standard Mumbai-sized washrooms (5x6.5 ft).",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "near metro",
+          "gym"
+        ],
+        "highlights": [
+          "Near DN Nagar Metro",
+          "Gated society"
+        ],
+        "description": "Well-maintained 2 BHK in Andheri West close to metro and schools.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-andheri-west-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-202",
+        "title": "2 BHK Luxury-Bath Residence in Powai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Powai",
+        "price_inr": 19500000,
+        "price_display": "₹1.95 Cr",
+        "bhk": 2,
+        "area_sqft": 1120,
+        "bathrooms": 2,
+        "washroom_notes": "Unusually large master washroom (8x10 ft) with marble finish and walk-in shower.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "swimming pool",
+          "gym",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Park facing",
+          "Lake view"
+        ],
+        "description": "Park-facing 2 BHK in Hiranandani Powai with oversized marble washrooms, modular kitchen, and full club amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-powai-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-DEL-251",
+        "title": "3 BHK Builder Floor in Saket, South Delhi",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Delhi",
+        "locality": "Saket",
+        "price_inr": 22500000,
+        "price_display": "₹2.25 Cr",
+        "bhk": 3,
+        "area_sqft": 1800,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9 ft) with Jaguar fittings and geysers.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Near Saket Metro",
+          "Large washrooms",
+          "Park facing"
+        ],
+        "description": "Newly built 3 BHK floor in Saket facing a neighborhood park with wide balconies and spacious washrooms.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-saket-delhi-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-NOI-301",
+        "title": "2 BHK Budget Apartment in Noida Sector 62",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Noida",
+        "locality": "Sector 62",
+        "price_inr": 4900000,
+        "price_display": "₹49 Lakh",
+        "bhk": 2,
+        "area_sqft": 1150,
+        "bathrooms": 2,
+        "washroom_notes": "Large washrooms (7.5x9 ft) with anti-skid tiles and separate dry area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "parking",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Affordable",
+          "5 min from Sector 62 Metro"
+        ],
+        "description": "Value-for-money 2 BHK in Noida Sector 62 featuring spacious washrooms, good sunlight, and metro connectivity.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-sector-62-noida-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-GUR-401",
+        "title": "3 BHK Independent Floor in DLF Phase 4, Gurgaon",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Gurgaon",
+        "locality": "DLF Phase",
+        "price_inr": 24000000,
+        "price_display": "₹2.40 Cr",
+        "bhk": 3,
+        "area_sqft": 2100,
+        "bathrooms": 3,
+        "washroom_notes": "Three expansive designer washrooms (9x11 ft) with jacuzzi in master suite.",
+        "balconies": 3,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "park facing"
+        ],
+        "highlights": [
+          "Huge washrooms",
+          "Quiet lane",
+          "Modular kitchen"
+        ],
+        "description": "Builder floor in DLF Phase 4 with expansive designer bathrooms, Italian marble flooring, and 2 covered car parks.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-dlf-phase-4-gurgaon-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-501",
+        "title": "2 BHK Apartment for Rent in Baner, Pune",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Baner",
+        "price_inr": 26000,
+        "price_display": "₹26,000/month",
+        "bhk": 2,
+        "area_sqft": 1100,
+        "bathrooms": 2,
+        "washroom_notes": "Generous 7x9 ft washrooms with solar water heater.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "gated community"
+        ],
+        "highlights": [
+          "Cheapest 2 BHK rent with spacious washrooms",
+          "Gated community"
+        ],
+        "description": "Well-kept 2 BHK for rent in Baner with spacious washrooms, modular kitchen, and full society amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-baner-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-502",
+        "title": "2 BHK Semi-Furnished Flat in Wakad, Pune",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Wakad",
+        "price_inr": 5900000,
+        "price_display": "₹59 Lakh",
+        "bhk": 2,
+        "area_sqft": 1090,
+        "bathrooms": 2,
+        "washroom_notes": "Well-planned 7x8.5 ft washrooms with exhaust and dry balcony.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "covered parking",
+          "security",
+          "lift",
+          "gated community"
+        ],
+        "highlights": [
+          "Under 60 Lakh",
+          "Near Hinjewadi IT Park"
+        ],
+        "description": "Semi-furnished 2 BHK in Wakad close to IT hub with modular kitchen and spacious bathrooms.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-wakad-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-HYD-601",
+        "title": "3 BHK High-Rise Flat in Gachibowli, Hyderabad",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Hyderabad",
+        "locality": "Gachibowli",
+        "price_inr": 11500000,
+        "price_display": "₹1.15 Cr",
+        "bhk": 3,
+        "area_sqft": 1720,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9.5 ft) with Grohe sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "power backup",
+          "gated community"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good ventilation",
+          "Near Financial District"
+        ],
+        "description": "East-facing 3 BHK in Gachibowli with spacious washrooms, wide balconies, and clubhouse access.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-gachibowli-hyderabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-CHE-701",
+        "title": "2 BHK Apartment in OMR Thoraipakkam, Chennai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Chennai",
+        "locality": "Thoraipakkam",
+        "price_inr": 5600000,
+        "price_display": "₹56 Lakh",
+        "bhk": 2,
+        "area_sqft": 1140,
+        "bathrooms": 2,
+        "washroom_notes": "Large ventilated washrooms (7x9 ft) with wet/dry partition.",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift"
+        ],
+        "highlights": [
+          "Near IT Corridor",
+          "Good sunlight"
+        ],
+        "description": "Bright 2 BHK apartment on OMR with spacious bathrooms and covered car parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-thoraipakkam-chennai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-JAI-801",
+        "title": "3 BHK Pet-Friendly Independent House for Rent in Vaishali Nagar, Jaipur",
+        "transaction_type": "rent",
+        "property_type": "independent_house",
+        "city": "Jaipur",
+        "locality": "Vaishali Nagar",
+        "price_inr": 31000,
+        "price_display": "₹31,000/month",
+        "bhk": 3,
+        "area_sqft": 1650,
+        "bathrooms": 3,
+        "washroom_notes": "Three large washrooms (8x9 ft) with natural ventilation.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "pet friendly",
+          "covered parking",
+          "security",
+          "balcony"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Private lawn"
+        ],
+        "description": "Spacious 3 BHK independent house in Vaishali Nagar, Jaipur with balcony, private lawn, and pet-friendly policy.",
+        "url": "https://www.99acres.com/3-bhk-independent-house-for-rent-in-vaishali-nagar-jaipur-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-AMD-901",
+        "title": "4 BHK Villa with Garden in Bopal, Ahmedabad",
+        "transaction_type": "buy",
+        "property_type": "villa",
+        "city": "Ahmedabad",
+        "locality": "Bopal",
+        "price_inr": 16500000,
+        "price_display": "₹1.65 Cr",
+        "bhk": 4,
+        "area_sqft": 2600,
+        "bathrooms": 4,
+        "washroom_notes": "Four oversized washrooms (8x10 ft) with walk-in shower and dressing area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "garden",
+          "covered parking",
+          "security",
+          "gated community",
+          "gym"
+        ],
+        "highlights": [
+          "Private garden",
+          "4 large washrooms",
+          "Gated villa society"
+        ],
+        "description": "Luxury 4 BHK villa in Bopal with landscaped private garden, 4 spacious washrooms, and modular kitchen.",
+        "url": "https://www.99acres.com/4-bhk-villa-in-bopal-ahmedabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-KOL-951",
+        "title": "2 BHK Apartment in New Town, Kolkata",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Kolkata",
+        "locality": "New Town",
+        "price_inr": 4400000,
+        "price_display": "₹44 Lakh",
+        "bhk": 2,
+        "area_sqft": 1020,
+        "bathrooms": 2,
+        "washroom_notes": "Spacious 7x8.5 ft washrooms with modern sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "near metro",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Affordable",
+          "Near New Town Metro"
+        ],
+        "description": "2 BHK flat in New Town Action Area II close to metro with spacious washrooms and good ventilation.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-new-town-kolkata-ffid",
+        "source": "catalog_fallback"
+      }
+    ]
+  },
+  "49d6f32cece982f0": {
+    "timestamp": 1798025225.097023,
+    "source": "catalog_fallback",
+    "listings": [
+      {
+        "property_id": "99A-BLR-101",
+        "title": "2 BHK Apartment in Electronic City Phase 1",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Electronic City",
+        "price_inr": 4600000,
+        "price_display": "₹46 Lakh",
+        "bhk": 2,
+        "area_sqft": 1080,
+        "bathrooms": 2,
+        "washroom_notes": "Compact standard washrooms (5x7 ft) with basic ceramic fittings.",
+        "balconies": 1,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "security",
+          "lift",
+          "power backup",
+          "parking"
+        ],
+        "highlights": [
+          "Budget friendly",
+          "Ready to move"
+        ],
+        "description": "Affordable 2 BHK flat in Electronic City near Wipro Gate with compact bathrooms and open parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-electronic-city-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-102",
+        "title": "2 BHK Spacious Flat in Whitefield with Oversized Washrooms",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Whitefield",
+        "price_inr": 5400000,
+        "price_display": "₹54 Lakh",
+        "bhk": 2,
+        "area_sqft": 1240,
+        "bathrooms": 2,
+        "washroom_notes": "Extra-large 8x10 ft master washroom and 7x8 ft guest washroom with separate glass shower cubicles and vanity.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "lift",
+          "security",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Best value in Whitefield",
+          "Cross ventilation"
+        ],
+        "description": "Well-ventilated 2 BHK apartment featuring unusually spacious washrooms with glass shower enclosures, modular kitchen, and covered parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-whitefield-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-103",
+        "title": "1 BHK Studio Apartment in Marathahalli",
+        "transaction_type": "buy",
+        "property_type": "studio",
+        "city": "Bangalore",
+        "locality": "Marathahalli",
+        "price_inr": 3800000,
+        "price_display": "₹38 Lakh",
+        "bhk": 1,
+        "area_sqft": 680,
+        "bathrooms": 1,
+        "washroom_notes": "Spacious attached washroom (7x9 ft) with modern Kohler fittings and wet/dry separation.",
+        "balconies": 1,
+        "furnishing": "furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "power backup",
+          "gym"
+        ],
+        "highlights": [
+          "Cheapest option with large washroom",
+          "Near IT corridor"
+        ],
+        "description": "Compact 1 BHK studio with an oversized luxury-style washroom, wet/dry glass partition, and full furnishing.",
+        "url": "https://www.99acres.com/1-bhk-flats-in-marathahalli-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-104",
+        "title": "3 BHK Corner Residence in Indiranagar",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Indiranagar",
+        "price_inr": 18500000,
+        "price_display": "₹1.85 Cr",
+        "bhk": 3,
+        "area_sqft": 1850,
+        "bathrooms": 3,
+        "washroom_notes": "Three large attached washrooms (8x11 ft master bath with bathtub + twin vanity).",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "gym",
+          "security",
+          "lift",
+          "power backup",
+          "near metro"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good sunlight",
+          "Walking distance to Indiranagar Metro"
+        ],
+        "description": "Bright corner 3 BHK with abundant natural light, cross ventilation, modular kitchen, and three spacious bathrooms.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-indiranagar-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-105",
+        "title": "2 BHK Furnished Flat for Rent in Koramangala 4th Block",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Koramangala",
+        "price_inr": 42000,
+        "price_display": "₹42,000/month",
+        "bhk": 2,
+        "area_sqft": 1200,
+        "bathrooms": 2,
+        "washroom_notes": "Two spacious washrooms (7x9 ft) with geysers and exhaust ventilation.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift",
+          "pet friendly"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Quiet tree-lined street"
+        ],
+        "description": "Fully furnished 2 BHK in Koramangala 4th Block with modular kitchen, spacious bathrooms, and quiet residential surroundings.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-koramangala-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-201",
+        "title": "2 BHK Sea-Breeze Apartment in Andheri West",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Andheri",
+        "price_inr": 21500000,
+        "price_display": "₹2.15 Cr",
+        "bhk": 2,
+        "area_sqft": 960,
+        "bathrooms": 2,
+        "washroom_notes": "Standard Mumbai-sized washrooms (5x6.5 ft).",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "near metro",
+          "gym"
+        ],
+        "highlights": [
+          "Near DN Nagar Metro",
+          "Gated society"
+        ],
+        "description": "Well-maintained 2 BHK in Andheri West close to metro and schools.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-andheri-west-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-202",
+        "title": "2 BHK Luxury-Bath Residence in Powai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Powai",
+        "price_inr": 19500000,
+        "price_display": "₹1.95 Cr",
+        "bhk": 2,
+        "area_sqft": 1120,
+        "bathrooms": 2,
+        "washroom_notes": "Unusually large master washroom (8x10 ft) with marble finish and walk-in shower.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "swimming pool",
+          "gym",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Park facing",
+          "Lake view"
+        ],
+        "description": "Park-facing 2 BHK in Hiranandani Powai with oversized marble washrooms, modular kitchen, and full club amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-powai-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-DEL-251",
+        "title": "3 BHK Builder Floor in Saket, South Delhi",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Delhi",
+        "locality": "Saket",
+        "price_inr": 22500000,
+        "price_display": "₹2.25 Cr",
+        "bhk": 3,
+        "area_sqft": 1800,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9 ft) with Jaguar fittings and geysers.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Near Saket Metro",
+          "Large washrooms",
+          "Park facing"
+        ],
+        "description": "Newly built 3 BHK floor in Saket facing a neighborhood park with wide balconies and spacious washrooms.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-saket-delhi-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-NOI-301",
+        "title": "2 BHK Budget Apartment in Noida Sector 62",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Noida",
+        "locality": "Sector 62",
+        "price_inr": 4900000,
+        "price_display": "₹49 Lakh",
+        "bhk": 2,
+        "area_sqft": 1150,
+        "bathrooms": 2,
+        "washroom_notes": "Large washrooms (7.5x9 ft) with anti-skid tiles and separate dry area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "parking",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Affordable",
+          "5 min from Sector 62 Metro"
+        ],
+        "description": "Value-for-money 2 BHK in Noida Sector 62 featuring spacious washrooms, good sunlight, and metro connectivity.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-sector-62-noida-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-GUR-401",
+        "title": "3 BHK Independent Floor in DLF Phase 4, Gurgaon",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Gurgaon",
+        "locality": "DLF Phase",
+        "price_inr": 24000000,
+        "price_display": "₹2.40 Cr",
+        "bhk": 3,
+        "area_sqft": 2100,
+        "bathrooms": 3,
+        "washroom_notes": "Three expansive designer washrooms (9x11 ft) with jacuzzi in master suite.",
+        "balconies": 3,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "park facing"
+        ],
+        "highlights": [
+          "Huge washrooms",
+          "Quiet lane",
+          "Modular kitchen"
+        ],
+        "description": "Builder floor in DLF Phase 4 with expansive designer bathrooms, Italian marble flooring, and 2 covered car parks.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-dlf-phase-4-gurgaon-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-501",
+        "title": "2 BHK Apartment for Rent in Baner, Pune",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Baner",
+        "price_inr": 26000,
+        "price_display": "₹26,000/month",
+        "bhk": 2,
+        "area_sqft": 1100,
+        "bathrooms": 2,
+        "washroom_notes": "Generous 7x9 ft washrooms with solar water heater.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "gated community"
+        ],
+        "highlights": [
+          "Cheapest 2 BHK rent with spacious washrooms",
+          "Gated community"
+        ],
+        "description": "Well-kept 2 BHK for rent in Baner with spacious washrooms, modular kitchen, and full society amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-baner-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-502",
+        "title": "2 BHK Semi-Furnished Flat in Wakad, Pune",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Wakad",
+        "price_inr": 5900000,
+        "price_display": "₹59 Lakh",
+        "bhk": 2,
+        "area_sqft": 1090,
+        "bathrooms": 2,
+        "washroom_notes": "Well-planned 7x8.5 ft washrooms with exhaust and dry balcony.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "covered parking",
+          "security",
+          "lift",
+          "gated community"
+        ],
+        "highlights": [
+          "Under 60 Lakh",
+          "Near Hinjewadi IT Park"
+        ],
+        "description": "Semi-furnished 2 BHK in Wakad close to IT hub with modular kitchen and spacious bathrooms.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-wakad-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-HYD-601",
+        "title": "3 BHK High-Rise Flat in Gachibowli, Hyderabad",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Hyderabad",
+        "locality": "Gachibowli",
+        "price_inr": 11500000,
+        "price_display": "₹1.15 Cr",
+        "bhk": 3,
+        "area_sqft": 1720,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9.5 ft) with Grohe sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "power backup",
+          "gated community"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good ventilation",
+          "Near Financial District"
+        ],
+        "description": "East-facing 3 BHK in Gachibowli with spacious washrooms, wide balconies, and clubhouse access.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-gachibowli-hyderabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-CHE-701",
+        "title": "2 BHK Apartment in OMR Thoraipakkam, Chennai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Chennai",
+        "locality": "Thoraipakkam",
+        "price_inr": 5600000,
+        "price_display": "₹56 Lakh",
+        "bhk": 2,
+        "area_sqft": 1140,
+        "bathrooms": 2,
+        "washroom_notes": "Large ventilated washrooms (7x9 ft) with wet/dry partition.",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift"
+        ],
+        "highlights": [
+          "Near IT Corridor",
+          "Good sunlight"
+        ],
+        "description": "Bright 2 BHK apartment on OMR with spacious bathrooms and covered car parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-thoraipakkam-chennai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-JAI-801",
+        "title": "3 BHK Pet-Friendly Independent House for Rent in Vaishali Nagar, Jaipur",
+        "transaction_type": "rent",
+        "property_type": "independent_house",
+        "city": "Jaipur",
+        "locality": "Vaishali Nagar",
+        "price_inr": 31000,
+        "price_display": "₹31,000/month",
+        "bhk": 3,
+        "area_sqft": 1650,
+        "bathrooms": 3,
+        "washroom_notes": "Three large washrooms (8x9 ft) with natural ventilation.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "pet friendly",
+          "covered parking",
+          "security",
+          "balcony"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Private lawn"
+        ],
+        "description": "Spacious 3 BHK independent house in Vaishali Nagar, Jaipur with balcony, private lawn, and pet-friendly policy.",
+        "url": "https://www.99acres.com/3-bhk-independent-house-for-rent-in-vaishali-nagar-jaipur-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-AMD-901",
+        "title": "4 BHK Villa with Garden in Bopal, Ahmedabad",
+        "transaction_type": "buy",
+        "property_type": "villa",
+        "city": "Ahmedabad",
+        "locality": "Bopal",
+        "price_inr": 16500000,
+        "price_display": "₹1.65 Cr",
+        "bhk": 4,
+        "area_sqft": 2600,
+        "bathrooms": 4,
+        "washroom_notes": "Four oversized washrooms (8x10 ft) with walk-in shower and dressing area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "garden",
+          "covered parking",
+          "security",
+          "gated community",
+          "gym"
+        ],
+        "highlights": [
+          "Private garden",
+          "4 large washrooms",
+          "Gated villa society"
+        ],
+        "description": "Luxury 4 BHK villa in Bopal with landscaped private garden, 4 spacious washrooms, and modular kitchen.",
+        "url": "https://www.99acres.com/4-bhk-villa-in-bopal-ahmedabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-KOL-951",
+        "title": "2 BHK Apartment in New Town, Kolkata",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Kolkata",
+        "locality": "New Town",
+        "price_inr": 4400000,
+        "price_display": "₹44 Lakh",
+        "bhk": 2,
+        "area_sqft": 1020,
+        "bathrooms": 2,
+        "washroom_notes": "Spacious 7x8.5 ft washrooms with modern sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "near metro",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Affordable",
+          "Near New Town Metro"
+        ],
+        "description": "2 BHK flat in New Town Action Area II close to metro with spacious washrooms and good ventilation.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-new-town-kolkata-ffid",
+        "source": "catalog_fallback"
+      }
+    ]
+  },
+  "82691d90af0886a0": {
+    "timestamp": 1798025225.143606,
+    "source": "catalog_fallback",
+    "listings": [
+      {
+        "property_id": "99A-BLR-101",
+        "title": "2 BHK Apartment in Electronic City Phase 1",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Electronic City",
+        "price_inr": 4600000,
+        "price_display": "₹46 Lakh",
+        "bhk": 2,
+        "area_sqft": 1080,
+        "bathrooms": 2,
+        "washroom_notes": "Compact standard washrooms (5x7 ft) with basic ceramic fittings.",
+        "balconies": 1,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "security",
+          "lift",
+          "power backup",
+          "parking"
+        ],
+        "highlights": [
+          "Budget friendly",
+          "Ready to move"
+        ],
+        "description": "Affordable 2 BHK flat in Electronic City near Wipro Gate with compact bathrooms and open parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-electronic-city-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-102",
+        "title": "2 BHK Spacious Flat in Whitefield with Oversized Washrooms",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Whitefield",
+        "price_inr": 5400000,
+        "price_display": "₹54 Lakh",
+        "bhk": 2,
+        "area_sqft": 1240,
+        "bathrooms": 2,
+        "washroom_notes": "Extra-large 8x10 ft master washroom and 7x8 ft guest washroom with separate glass shower cubicles and vanity.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "lift",
+          "security",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Best value in Whitefield",
+          "Cross ventilation"
+        ],
+        "description": "Well-ventilated 2 BHK apartment featuring unusually spacious washrooms with glass shower enclosures, modular kitchen, and covered parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-whitefield-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-103",
+        "title": "1 BHK Studio Apartment in Marathahalli",
+        "transaction_type": "buy",
+        "property_type": "studio",
+        "city": "Bangalore",
+        "locality": "Marathahalli",
+        "price_inr": 3800000,
+        "price_display": "₹38 Lakh",
+        "bhk": 1,
+        "area_sqft": 680,
+        "bathrooms": 1,
+        "washroom_notes": "Spacious attached washroom (7x9 ft) with modern Kohler fittings and wet/dry separation.",
+        "balconies": 1,
+        "furnishing": "furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "power backup",
+          "gym"
+        ],
+        "highlights": [
+          "Cheapest option with large washroom",
+          "Near IT corridor"
+        ],
+        "description": "Compact 1 BHK studio with an oversized luxury-style washroom, wet/dry glass partition, and full furnishing.",
+        "url": "https://www.99acres.com/1-bhk-flats-in-marathahalli-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-104",
+        "title": "3 BHK Corner Residence in Indiranagar",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Indiranagar",
+        "price_inr": 18500000,
+        "price_display": "₹1.85 Cr",
+        "bhk": 3,
+        "area_sqft": 1850,
+        "bathrooms": 3,
+        "washroom_notes": "Three large attached washrooms (8x11 ft master bath with bathtub + twin vanity).",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "gym",
+          "security",
+          "lift",
+          "power backup",
+          "near metro"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good sunlight",
+          "Walking distance to Indiranagar Metro"
+        ],
+        "description": "Bright corner 3 BHK with abundant natural light, cross ventilation, modular kitchen, and three spacious bathrooms.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-indiranagar-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-105",
+        "title": "2 BHK Furnished Flat for Rent in Koramangala 4th Block",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Koramangala",
+        "price_inr": 42000,
+        "price_display": "₹42,000/month",
+        "bhk": 2,
+        "area_sqft": 1200,
+        "bathrooms": 2,
+        "washroom_notes": "Two spacious washrooms (7x9 ft) with geysers and exhaust ventilation.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift",
+          "pet friendly"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Quiet tree-lined street"
+        ],
+        "description": "Fully furnished 2 BHK in Koramangala 4th Block with modular kitchen, spacious bathrooms, and quiet residential surroundings.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-koramangala-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-201",
+        "title": "2 BHK Sea-Breeze Apartment in Andheri West",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Andheri",
+        "price_inr": 21500000,
+        "price_display": "₹2.15 Cr",
+        "bhk": 2,
+        "area_sqft": 960,
+        "bathrooms": 2,
+        "washroom_notes": "Standard Mumbai-sized washrooms (5x6.5 ft).",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "near metro",
+          "gym"
+        ],
+        "highlights": [
+          "Near DN Nagar Metro",
+          "Gated society"
+        ],
+        "description": "Well-maintained 2 BHK in Andheri West close to metro and schools.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-andheri-west-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-202",
+        "title": "2 BHK Luxury-Bath Residence in Powai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Powai",
+        "price_inr": 19500000,
+        "price_display": "₹1.95 Cr",
+        "bhk": 2,
+        "area_sqft": 1120,
+        "bathrooms": 2,
+        "washroom_notes": "Unusually large master washroom (8x10 ft) with marble finish and walk-in shower.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "swimming pool",
+          "gym",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Park facing",
+          "Lake view"
+        ],
+        "description": "Park-facing 2 BHK in Hiranandani Powai with oversized marble washrooms, modular kitchen, and full club amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-powai-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-DEL-251",
+        "title": "3 BHK Builder Floor in Saket, South Delhi",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Delhi",
+        "locality": "Saket",
+        "price_inr": 22500000,
+        "price_display": "₹2.25 Cr",
+        "bhk": 3,
+        "area_sqft": 1800,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9 ft) with Jaguar fittings and geysers.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Near Saket Metro",
+          "Large washrooms",
+          "Park facing"
+        ],
+        "description": "Newly built 3 BHK floor in Saket facing a neighborhood park with wide balconies and spacious washrooms.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-saket-delhi-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-NOI-301",
+        "title": "2 BHK Budget Apartment in Noida Sector 62",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Noida",
+        "locality": "Sector 62",
+        "price_inr": 4900000,
+        "price_display": "₹49 Lakh",
+        "bhk": 2,
+        "area_sqft": 1150,
+        "bathrooms": 2,
+        "washroom_notes": "Large washrooms (7.5x9 ft) with anti-skid tiles and separate dry area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "parking",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Affordable",
+          "5 min from Sector 62 Metro"
+        ],
+        "description": "Value-for-money 2 BHK in Noida Sector 62 featuring spacious washrooms, good sunlight, and metro connectivity.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-sector-62-noida-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-GUR-401",
+        "title": "3 BHK Independent Floor in DLF Phase 4, Gurgaon",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Gurgaon",
+        "locality": "DLF Phase",
+        "price_inr": 24000000,
+        "price_display": "₹2.40 Cr",
+        "bhk": 3,
+        "area_sqft": 2100,
+        "bathrooms": 3,
+        "washroom_notes": "Three expansive designer washrooms (9x11 ft) with jacuzzi in master suite.",
+        "balconies": 3,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "park facing"
+        ],
+        "highlights": [
+          "Huge washrooms",
+          "Quiet lane",
+          "Modular kitchen"
+        ],
+        "description": "Builder floor in DLF Phase 4 with expansive designer bathrooms, Italian marble flooring, and 2 covered car parks.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-dlf-phase-4-gurgaon-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-501",
+        "title": "2 BHK Apartment for Rent in Baner, Pune",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Baner",
+        "price_inr": 26000,
+        "price_display": "₹26,000/month",
+        "bhk": 2,
+        "area_sqft": 1100,
+        "bathrooms": 2,
+        "washroom_notes": "Generous 7x9 ft washrooms with solar water heater.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "gated community"
+        ],
+        "highlights": [
+          "Cheapest 2 BHK rent with spacious washrooms",
+          "Gated community"
+        ],
+        "description": "Well-kept 2 BHK for rent in Baner with spacious washrooms, modular kitchen, and full society amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-baner-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-502",
+        "title": "2 BHK Semi-Furnished Flat in Wakad, Pune",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Wakad",
+        "price_inr": 5900000,
+        "price_display": "₹59 Lakh",
+        "bhk": 2,
+        "area_sqft": 1090,
+        "bathrooms": 2,
+        "washroom_notes": "Well-planned 7x8.5 ft washrooms with exhaust and dry balcony.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "covered parking",
+          "security",
+          "lift",
+          "gated community"
+        ],
+        "highlights": [
+          "Under 60 Lakh",
+          "Near Hinjewadi IT Park"
+        ],
+        "description": "Semi-furnished 2 BHK in Wakad close to IT hub with modular kitchen and spacious bathrooms.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-wakad-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-HYD-601",
+        "title": "3 BHK High-Rise Flat in Gachibowli, Hyderabad",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Hyderabad",
+        "locality": "Gachibowli",
+        "price_inr": 11500000,
+        "price_display": "₹1.15 Cr",
+        "bhk": 3,
+        "area_sqft": 1720,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9.5 ft) with Grohe sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "power backup",
+          "gated community"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good ventilation",
+          "Near Financial District"
+        ],
+        "description": "East-facing 3 BHK in Gachibowli with spacious washrooms, wide balconies, and clubhouse access.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-gachibowli-hyderabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-CHE-701",
+        "title": "2 BHK Apartment in OMR Thoraipakkam, Chennai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Chennai",
+        "locality": "Thoraipakkam",
+        "price_inr": 5600000,
+        "price_display": "₹56 Lakh",
+        "bhk": 2,
+        "area_sqft": 1140,
+        "bathrooms": 2,
+        "washroom_notes": "Large ventilated washrooms (7x9 ft) with wet/dry partition.",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift"
+        ],
+        "highlights": [
+          "Near IT Corridor",
+          "Good sunlight"
+        ],
+        "description": "Bright 2 BHK apartment on OMR with spacious bathrooms and covered car parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-thoraipakkam-chennai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-JAI-801",
+        "title": "3 BHK Pet-Friendly Independent House for Rent in Vaishali Nagar, Jaipur",
+        "transaction_type": "rent",
+        "property_type": "independent_house",
+        "city": "Jaipur",
+        "locality": "Vaishali Nagar",
+        "price_inr": 31000,
+        "price_display": "₹31,000/month",
+        "bhk": 3,
+        "area_sqft": 1650,
+        "bathrooms": 3,
+        "washroom_notes": "Three large washrooms (8x9 ft) with natural ventilation.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "pet friendly",
+          "covered parking",
+          "security",
+          "balcony"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Private lawn"
+        ],
+        "description": "Spacious 3 BHK independent house in Vaishali Nagar, Jaipur with balcony, private lawn, and pet-friendly policy.",
+        "url": "https://www.99acres.com/3-bhk-independent-house-for-rent-in-vaishali-nagar-jaipur-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-AMD-901",
+        "title": "4 BHK Villa with Garden in Bopal, Ahmedabad",
+        "transaction_type": "buy",
+        "property_type": "villa",
+        "city": "Ahmedabad",
+        "locality": "Bopal",
+        "price_inr": 16500000,
+        "price_display": "₹1.65 Cr",
+        "bhk": 4,
+        "area_sqft": 2600,
+        "bathrooms": 4,
+        "washroom_notes": "Four oversized washrooms (8x10 ft) with walk-in shower and dressing area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "garden",
+          "covered parking",
+          "security",
+          "gated community",
+          "gym"
+        ],
+        "highlights": [
+          "Private garden",
+          "4 large washrooms",
+          "Gated villa society"
+        ],
+        "description": "Luxury 4 BHK villa in Bopal with landscaped private garden, 4 spacious washrooms, and modular kitchen.",
+        "url": "https://www.99acres.com/4-bhk-villa-in-bopal-ahmedabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-KOL-951",
+        "title": "2 BHK Apartment in New Town, Kolkata",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Kolkata",
+        "locality": "New Town",
+        "price_inr": 4400000,
+        "price_display": "₹44 Lakh",
+        "bhk": 2,
+        "area_sqft": 1020,
+        "bathrooms": 2,
+        "washroom_notes": "Spacious 7x8.5 ft washrooms with modern sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "near metro",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Affordable",
+          "Near New Town Metro"
+        ],
+        "description": "2 BHK flat in New Town Action Area II close to metro with spacious washrooms and good ventilation.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-new-town-kolkata-ffid",
+        "source": "catalog_fallback"
+      }
+    ]
+  },
+  "17b584af7ed2f7c8": {
+    "timestamp": 1798024187.452363,
+    "source": "catalog_fallback",
+    "listings": [
+      {
+        "property_id": "99A-BLR-101",
+        "title": "2 BHK Apartment in Electronic City Phase 1",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Electronic City",
+        "price_inr": 4600000,
+        "price_display": "₹46 Lakh",
+        "bhk": 2,
+        "area_sqft": 1080,
+        "bathrooms": 2,
+        "washroom_notes": "Compact standard washrooms (5x7 ft) with basic ceramic fittings.",
+        "balconies": 1,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "security",
+          "lift",
+          "power backup",
+          "parking"
+        ],
+        "highlights": [
+          "Budget friendly",
+          "Ready to move"
+        ],
+        "description": "Affordable 2 BHK flat in Electronic City near Wipro Gate with compact bathrooms and open parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-electronic-city-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-102",
+        "title": "2 BHK Spacious Flat in Whitefield with Oversized Washrooms",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Whitefield",
+        "price_inr": 5400000,
+        "price_display": "₹54 Lakh",
+        "bhk": 2,
+        "area_sqft": 1240,
+        "bathrooms": 2,
+        "washroom_notes": "Extra-large 8x10 ft master washroom and 7x8 ft guest washroom with separate glass shower cubicles and vanity.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "lift",
+          "security",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Best value in Whitefield",
+          "Cross ventilation"
+        ],
+        "description": "Well-ventilated 2 BHK apartment featuring unusually spacious washrooms with glass shower enclosures, modular kitchen, and covered parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-whitefield-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-103",
+        "title": "1 BHK Studio Apartment in Marathahalli",
+        "transaction_type": "buy",
+        "property_type": "studio",
+        "city": "Bangalore",
+        "locality": "Marathahalli",
+        "price_inr": 3800000,
+        "price_display": "₹38 Lakh",
+        "bhk": 1,
+        "area_sqft": 680,
+        "bathrooms": 1,
+        "washroom_notes": "Spacious attached washroom (7x9 ft) with modern Kohler fittings and wet/dry separation.",
+        "balconies": 1,
+        "furnishing": "furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "power backup",
+          "gym"
+        ],
+        "highlights": [
+          "Cheapest option with large washroom",
+          "Near IT corridor"
+        ],
+        "description": "Compact 1 BHK studio with an oversized luxury-style washroom, wet/dry glass partition, and full furnishing.",
+        "url": "https://www.99acres.com/1-bhk-flats-in-marathahalli-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-104",
+        "title": "3 BHK Corner Residence in Indiranagar",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Indiranagar",
+        "price_inr": 18500000,
+        "price_display": "₹1.85 Cr",
+        "bhk": 3,
+        "area_sqft": 1850,
+        "bathrooms": 3,
+        "washroom_notes": "Three large attached washrooms (8x11 ft master bath with bathtub + twin vanity).",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "gym",
+          "security",
+          "lift",
+          "power backup",
+          "near metro"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good sunlight",
+          "Walking distance to Indiranagar Metro"
+        ],
+        "description": "Bright corner 3 BHK with abundant natural light, cross ventilation, modular kitchen, and three spacious bathrooms.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-indiranagar-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-105",
+        "title": "2 BHK Furnished Flat for Rent in Koramangala 4th Block",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Koramangala",
+        "price_inr": 42000,
+        "price_display": "₹42,000/month",
+        "bhk": 2,
+        "area_sqft": 1200,
+        "bathrooms": 2,
+        "washroom_notes": "Two spacious washrooms (7x9 ft) with geysers and exhaust ventilation.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift",
+          "pet friendly"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Quiet tree-lined street"
+        ],
+        "description": "Fully furnished 2 BHK in Koramangala 4th Block with modular kitchen, spacious bathrooms, and quiet residential surroundings.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-koramangala-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-201",
+        "title": "2 BHK Sea-Breeze Apartment in Andheri West",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Andheri",
+        "price_inr": 21500000,
+        "price_display": "₹2.15 Cr",
+        "bhk": 2,
+        "area_sqft": 960,
+        "bathrooms": 2,
+        "washroom_notes": "Standard Mumbai-sized washrooms (5x6.5 ft).",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "near metro",
+          "gym"
+        ],
+        "highlights": [
+          "Near DN Nagar Metro",
+          "Gated society"
+        ],
+        "description": "Well-maintained 2 BHK in Andheri West close to metro and schools.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-andheri-west-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-202",
+        "title": "2 BHK Luxury-Bath Residence in Powai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Powai",
+        "price_inr": 19500000,
+        "price_display": "₹1.95 Cr",
+        "bhk": 2,
+        "area_sqft": 1120,
+        "bathrooms": 2,
+        "washroom_notes": "Unusually large master washroom (8x10 ft) with marble finish and walk-in shower.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "swimming pool",
+          "gym",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Park facing",
+          "Lake view"
+        ],
+        "description": "Park-facing 2 BHK in Hiranandani Powai with oversized marble washrooms, modular kitchen, and full club amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-powai-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-DEL-251",
+        "title": "3 BHK Builder Floor in Saket, South Delhi",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Delhi",
+        "locality": "Saket",
+        "price_inr": 22500000,
+        "price_display": "₹2.25 Cr",
+        "bhk": 3,
+        "area_sqft": 1800,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9 ft) with Jaguar fittings and geysers.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Near Saket Metro",
+          "Large washrooms",
+          "Park facing"
+        ],
+        "description": "Newly built 3 BHK floor in Saket facing a neighborhood park with wide balconies and spacious washrooms.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-saket-delhi-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-NOI-301",
+        "title": "2 BHK Budget Apartment in Noida Sector 62",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Noida",
+        "locality": "Sector 62",
+        "price_inr": 4900000,
+        "price_display": "₹49 Lakh",
+        "bhk": 2,
+        "area_sqft": 1150,
+        "bathrooms": 2,
+        "washroom_notes": "Large washrooms (7.5x9 ft) with anti-skid tiles and separate dry area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "parking",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Affordable",
+          "5 min from Sector 62 Metro"
+        ],
+        "description": "Value-for-money 2 BHK in Noida Sector 62 featuring spacious washrooms, good sunlight, and metro connectivity.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-sector-62-noida-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-GUR-401",
+        "title": "3 BHK Independent Floor in DLF Phase 4, Gurgaon",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Gurgaon",
+        "locality": "DLF Phase",
+        "price_inr": 24000000,
+        "price_display": "₹2.40 Cr",
+        "bhk": 3,
+        "area_sqft": 2100,
+        "bathrooms": 3,
+        "washroom_notes": "Three expansive designer washrooms (9x11 ft) with jacuzzi in master suite.",
+        "balconies": 3,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "park facing"
+        ],
+        "highlights": [
+          "Huge washrooms",
+          "Quiet lane",
+          "Modular kitchen"
+        ],
+        "description": "Builder floor in DLF Phase 4 with expansive designer bathrooms, Italian marble flooring, and 2 covered car parks.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-dlf-phase-4-gurgaon-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-501",
+        "title": "2 BHK Apartment for Rent in Baner, Pune",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Baner",
+        "price_inr": 26000,
+        "price_display": "₹26,000/month",
+        "bhk": 2,
+        "area_sqft": 1100,
+        "bathrooms": 2,
+        "washroom_notes": "Generous 7x9 ft washrooms with solar water heater.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "gated community"
+        ],
+        "highlights": [
+          "Cheapest 2 BHK rent with spacious washrooms",
+          "Gated community"
+        ],
+        "description": "Well-kept 2 BHK for rent in Baner with spacious washrooms, modular kitchen, and full society amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-baner-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-502",
+        "title": "2 BHK Semi-Furnished Flat in Wakad, Pune",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Wakad",
+        "price_inr": 5900000,
+        "price_display": "₹59 Lakh",
+        "bhk": 2,
+        "area_sqft": 1090,
+        "bathrooms": 2,
+        "washroom_notes": "Well-planned 7x8.5 ft washrooms with exhaust and dry balcony.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "covered parking",
+          "security",
+          "lift",
+          "gated community"
+        ],
+        "highlights": [
+          "Under 60 Lakh",
+          "Near Hinjewadi IT Park"
+        ],
+        "description": "Semi-furnished 2 BHK in Wakad close to IT hub with modular kitchen and spacious bathrooms.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-wakad-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-HYD-601",
+        "title": "3 BHK High-Rise Flat in Gachibowli, Hyderabad",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Hyderabad",
+        "locality": "Gachibowli",
+        "price_inr": 11500000,
+        "price_display": "₹1.15 Cr",
+        "bhk": 3,
+        "area_sqft": 1720,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9.5 ft) with Grohe sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "power backup",
+          "gated community"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good ventilation",
+          "Near Financial District"
+        ],
+        "description": "East-facing 3 BHK in Gachibowli with spacious washrooms, wide balconies, and clubhouse access.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-gachibowli-hyderabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-CHE-701",
+        "title": "2 BHK Apartment in OMR Thoraipakkam, Chennai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Chennai",
+        "locality": "Thoraipakkam",
+        "price_inr": 5600000,
+        "price_display": "₹56 Lakh",
+        "bhk": 2,
+        "area_sqft": 1140,
+        "bathrooms": 2,
+        "washroom_notes": "Large ventilated washrooms (7x9 ft) with wet/dry partition.",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift"
+        ],
+        "highlights": [
+          "Near IT Corridor",
+          "Good sunlight"
+        ],
+        "description": "Bright 2 BHK apartment on OMR with spacious bathrooms and covered car parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-thoraipakkam-chennai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-JAI-801",
+        "title": "3 BHK Pet-Friendly Independent House for Rent in Vaishali Nagar, Jaipur",
+        "transaction_type": "rent",
+        "property_type": "independent_house",
+        "city": "Jaipur",
+        "locality": "Vaishali Nagar",
+        "price_inr": 31000,
+        "price_display": "₹31,000/month",
+        "bhk": 3,
+        "area_sqft": 1650,
+        "bathrooms": 3,
+        "washroom_notes": "Three large washrooms (8x9 ft) with natural ventilation.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "pet friendly",
+          "covered parking",
+          "security",
+          "balcony"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Private lawn"
+        ],
+        "description": "Spacious 3 BHK independent house in Vaishali Nagar, Jaipur with balcony, private lawn, and pet-friendly policy.",
+        "url": "https://www.99acres.com/3-bhk-independent-house-for-rent-in-vaishali-nagar-jaipur-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-AMD-901",
+        "title": "4 BHK Villa with Garden in Bopal, Ahmedabad",
+        "transaction_type": "buy",
+        "property_type": "villa",
+        "city": "Ahmedabad",
+        "locality": "Bopal",
+        "price_inr": 16500000,
+        "price_display": "₹1.65 Cr",
+        "bhk": 4,
+        "area_sqft": 2600,
+        "bathrooms": 4,
+        "washroom_notes": "Four oversized washrooms (8x10 ft) with walk-in shower and dressing area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "garden",
+          "covered parking",
+          "security",
+          "gated community",
+          "gym"
+        ],
+        "highlights": [
+          "Private garden",
+          "4 large washrooms",
+          "Gated villa society"
+        ],
+        "description": "Luxury 4 BHK villa in Bopal with landscaped private garden, 4 spacious washrooms, and modular kitchen.",
+        "url": "https://www.99acres.com/4-bhk-villa-in-bopal-ahmedabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-KOL-951",
+        "title": "2 BHK Apartment in New Town, Kolkata",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Kolkata",
+        "locality": "New Town",
+        "price_inr": 4400000,
+        "price_display": "₹44 Lakh",
+        "bhk": 2,
+        "area_sqft": 1020,
+        "bathrooms": 2,
+        "washroom_notes": "Spacious 7x8.5 ft washrooms with modern sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "near metro",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Affordable",
+          "Near New Town Metro"
+        ],
+        "description": "2 BHK flat in New Town Action Area II close to metro with spacious washrooms and good ventilation.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-new-town-kolkata-ffid",
+        "source": "catalog_fallback"
+      }
+    ]
+  },
+  "962b2bce08f2762e": {
+    "timestamp": 1798024187.647191,
+    "source": "catalog_fallback",
+    "listings": [
+      {
+        "property_id": "99A-BLR-101",
+        "title": "2 BHK Apartment in Electronic City Phase 1",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Electronic City",
+        "price_inr": 4600000,
+        "price_display": "₹46 Lakh",
+        "bhk": 2,
+        "area_sqft": 1080,
+        "bathrooms": 2,
+        "washroom_notes": "Compact standard washrooms (5x7 ft) with basic ceramic fittings.",
+        "balconies": 1,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "security",
+          "lift",
+          "power backup",
+          "parking"
+        ],
+        "highlights": [
+          "Budget friendly",
+          "Ready to move"
+        ],
+        "description": "Affordable 2 BHK flat in Electronic City near Wipro Gate with compact bathrooms and open parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-electronic-city-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-102",
+        "title": "2 BHK Spacious Flat in Whitefield with Oversized Washrooms",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Whitefield",
+        "price_inr": 5400000,
+        "price_display": "₹54 Lakh",
+        "bhk": 2,
+        "area_sqft": 1240,
+        "bathrooms": 2,
+        "washroom_notes": "Extra-large 8x10 ft master washroom and 7x8 ft guest washroom with separate glass shower cubicles and vanity.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "lift",
+          "security",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Best value in Whitefield",
+          "Cross ventilation"
+        ],
+        "description": "Well-ventilated 2 BHK apartment featuring unusually spacious washrooms with glass shower enclosures, modular kitchen, and covered parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-whitefield-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-103",
+        "title": "1 BHK Studio Apartment in Marathahalli",
+        "transaction_type": "buy",
+        "property_type": "studio",
+        "city": "Bangalore",
+        "locality": "Marathahalli",
+        "price_inr": 3800000,
+        "price_display": "₹38 Lakh",
+        "bhk": 1,
+        "area_sqft": 680,
+        "bathrooms": 1,
+        "washroom_notes": "Spacious attached washroom (7x9 ft) with modern Kohler fittings and wet/dry separation.",
+        "balconies": 1,
+        "furnishing": "furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "power backup",
+          "gym"
+        ],
+        "highlights": [
+          "Cheapest option with large washroom",
+          "Near IT corridor"
+        ],
+        "description": "Compact 1 BHK studio with an oversized luxury-style washroom, wet/dry glass partition, and full furnishing.",
+        "url": "https://www.99acres.com/1-bhk-flats-in-marathahalli-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-104",
+        "title": "3 BHK Corner Residence in Indiranagar",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Indiranagar",
+        "price_inr": 18500000,
+        "price_display": "₹1.85 Cr",
+        "bhk": 3,
+        "area_sqft": 1850,
+        "bathrooms": 3,
+        "washroom_notes": "Three large attached washrooms (8x11 ft master bath with bathtub + twin vanity).",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "gym",
+          "security",
+          "lift",
+          "power backup",
+          "near metro"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good sunlight",
+          "Walking distance to Indiranagar Metro"
+        ],
+        "description": "Bright corner 3 BHK with abundant natural light, cross ventilation, modular kitchen, and three spacious bathrooms.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-indiranagar-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-105",
+        "title": "2 BHK Furnished Flat for Rent in Koramangala 4th Block",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Koramangala",
+        "price_inr": 42000,
+        "price_display": "₹42,000/month",
+        "bhk": 2,
+        "area_sqft": 1200,
+        "bathrooms": 2,
+        "washroom_notes": "Two spacious washrooms (7x9 ft) with geysers and exhaust ventilation.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift",
+          "pet friendly"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Quiet tree-lined street"
+        ],
+        "description": "Fully furnished 2 BHK in Koramangala 4th Block with modular kitchen, spacious bathrooms, and quiet residential surroundings.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-koramangala-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-201",
+        "title": "2 BHK Sea-Breeze Apartment in Andheri West",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Andheri",
+        "price_inr": 21500000,
+        "price_display": "₹2.15 Cr",
+        "bhk": 2,
+        "area_sqft": 960,
+        "bathrooms": 2,
+        "washroom_notes": "Standard Mumbai-sized washrooms (5x6.5 ft).",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "near metro",
+          "gym"
+        ],
+        "highlights": [
+          "Near DN Nagar Metro",
+          "Gated society"
+        ],
+        "description": "Well-maintained 2 BHK in Andheri West close to metro and schools.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-andheri-west-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-202",
+        "title": "2 BHK Luxury-Bath Residence in Powai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Powai",
+        "price_inr": 19500000,
+        "price_display": "₹1.95 Cr",
+        "bhk": 2,
+        "area_sqft": 1120,
+        "bathrooms": 2,
+        "washroom_notes": "Unusually large master washroom (8x10 ft) with marble finish and walk-in shower.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "swimming pool",
+          "gym",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Park facing",
+          "Lake view"
+        ],
+        "description": "Park-facing 2 BHK in Hiranandani Powai with oversized marble washrooms, modular kitchen, and full club amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-powai-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-DEL-251",
+        "title": "3 BHK Builder Floor in Saket, South Delhi",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Delhi",
+        "locality": "Saket",
+        "price_inr": 22500000,
+        "price_display": "₹2.25 Cr",
+        "bhk": 3,
+        "area_sqft": 1800,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9 ft) with Jaguar fittings and geysers.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Near Saket Metro",
+          "Large washrooms",
+          "Park facing"
+        ],
+        "description": "Newly built 3 BHK floor in Saket facing a neighborhood park with wide balconies and spacious washrooms.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-saket-delhi-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-NOI-301",
+        "title": "2 BHK Budget Apartment in Noida Sector 62",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Noida",
+        "locality": "Sector 62",
+        "price_inr": 4900000,
+        "price_display": "₹49 Lakh",
+        "bhk": 2,
+        "area_sqft": 1150,
+        "bathrooms": 2,
+        "washroom_notes": "Large washrooms (7.5x9 ft) with anti-skid tiles and separate dry area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "parking",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Affordable",
+          "5 min from Sector 62 Metro"
+        ],
+        "description": "Value-for-money 2 BHK in Noida Sector 62 featuring spacious washrooms, good sunlight, and metro connectivity.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-sector-62-noida-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-GUR-401",
+        "title": "3 BHK Independent Floor in DLF Phase 4, Gurgaon",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Gurgaon",
+        "locality": "DLF Phase",
+        "price_inr": 24000000,
+        "price_display": "₹2.40 Cr",
+        "bhk": 3,
+        "area_sqft": 2100,
+        "bathrooms": 3,
+        "washroom_notes": "Three expansive designer washrooms (9x11 ft) with jacuzzi in master suite.",
+        "balconies": 3,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "park facing"
+        ],
+        "highlights": [
+          "Huge washrooms",
+          "Quiet lane",
+          "Modular kitchen"
+        ],
+        "description": "Builder floor in DLF Phase 4 with expansive designer bathrooms, Italian marble flooring, and 2 covered car parks.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-dlf-phase-4-gurgaon-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-501",
+        "title": "2 BHK Apartment for Rent in Baner, Pune",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Baner",
+        "price_inr": 26000,
+        "price_display": "₹26,000/month",
+        "bhk": 2,
+        "area_sqft": 1100,
+        "bathrooms": 2,
+        "washroom_notes": "Generous 7x9 ft washrooms with solar water heater.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "gated community"
+        ],
+        "highlights": [
+          "Cheapest 2 BHK rent with spacious washrooms",
+          "Gated community"
+        ],
+        "description": "Well-kept 2 BHK for rent in Baner with spacious washrooms, modular kitchen, and full society amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-baner-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-502",
+        "title": "2 BHK Semi-Furnished Flat in Wakad, Pune",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Wakad",
+        "price_inr": 5900000,
+        "price_display": "₹59 Lakh",
+        "bhk": 2,
+        "area_sqft": 1090,
+        "bathrooms": 2,
+        "washroom_notes": "Well-planned 7x8.5 ft washrooms with exhaust and dry balcony.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "covered parking",
+          "security",
+          "lift",
+          "gated community"
+        ],
+        "highlights": [
+          "Under 60 Lakh",
+          "Near Hinjewadi IT Park"
+        ],
+        "description": "Semi-furnished 2 BHK in Wakad close to IT hub with modular kitchen and spacious bathrooms.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-wakad-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-HYD-601",
+        "title": "3 BHK High-Rise Flat in Gachibowli, Hyderabad",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Hyderabad",
+        "locality": "Gachibowli",
+        "price_inr": 11500000,
+        "price_display": "₹1.15 Cr",
+        "bhk": 3,
+        "area_sqft": 1720,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9.5 ft) with Grohe sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "power backup",
+          "gated community"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good ventilation",
+          "Near Financial District"
+        ],
+        "description": "East-facing 3 BHK in Gachibowli with spacious washrooms, wide balconies, and clubhouse access.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-gachibowli-hyderabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-CHE-701",
+        "title": "2 BHK Apartment in OMR Thoraipakkam, Chennai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Chennai",
+        "locality": "Thoraipakkam",
+        "price_inr": 5600000,
+        "price_display": "₹56 Lakh",
+        "bhk": 2,
+        "area_sqft": 1140,
+        "bathrooms": 2,
+        "washroom_notes": "Large ventilated washrooms (7x9 ft) with wet/dry partition.",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift"
+        ],
+        "highlights": [
+          "Near IT Corridor",
+          "Good sunlight"
+        ],
+        "description": "Bright 2 BHK apartment on OMR with spacious bathrooms and covered car parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-thoraipakkam-chennai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-JAI-801",
+        "title": "3 BHK Pet-Friendly Independent House for Rent in Vaishali Nagar, Jaipur",
+        "transaction_type": "rent",
+        "property_type": "independent_house",
+        "city": "Jaipur",
+        "locality": "Vaishali Nagar",
+        "price_inr": 31000,
+        "price_display": "₹31,000/month",
+        "bhk": 3,
+        "area_sqft": 1650,
+        "bathrooms": 3,
+        "washroom_notes": "Three large washrooms (8x9 ft) with natural ventilation.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "pet friendly",
+          "covered parking",
+          "security",
+          "balcony"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Private lawn"
+        ],
+        "description": "Spacious 3 BHK independent house in Vaishali Nagar, Jaipur with balcony, private lawn, and pet-friendly policy.",
+        "url": "https://www.99acres.com/3-bhk-independent-house-for-rent-in-vaishali-nagar-jaipur-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-AMD-901",
+        "title": "4 BHK Villa with Garden in Bopal, Ahmedabad",
+        "transaction_type": "buy",
+        "property_type": "villa",
+        "city": "Ahmedabad",
+        "locality": "Bopal",
+        "price_inr": 16500000,
+        "price_display": "₹1.65 Cr",
+        "bhk": 4,
+        "area_sqft": 2600,
+        "bathrooms": 4,
+        "washroom_notes": "Four oversized washrooms (8x10 ft) with walk-in shower and dressing area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "garden",
+          "covered parking",
+          "security",
+          "gated community",
+          "gym"
+        ],
+        "highlights": [
+          "Private garden",
+          "4 large washrooms",
+          "Gated villa society"
+        ],
+        "description": "Luxury 4 BHK villa in Bopal with landscaped private garden, 4 spacious washrooms, and modular kitchen.",
+        "url": "https://www.99acres.com/4-bhk-villa-in-bopal-ahmedabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-KOL-951",
+        "title": "2 BHK Apartment in New Town, Kolkata",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Kolkata",
+        "locality": "New Town",
+        "price_inr": 4400000,
+        "price_display": "₹44 Lakh",
+        "bhk": 2,
+        "area_sqft": 1020,
+        "bathrooms": 2,
+        "washroom_notes": "Spacious 7x8.5 ft washrooms with modern sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "near metro",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Affordable",
+          "Near New Town Metro"
+        ],
+        "description": "2 BHK flat in New Town Action Area II close to metro with spacious washrooms and good ventilation.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-new-town-kolkata-ffid",
+        "source": "catalog_fallback"
+      }
+    ]
+  },
+  "e1e5b64e59a689e6": {
+    "timestamp": 1798025061.451066,
+    "source": "catalog_fallback",
+    "listings": [
+      {
+        "property_id": "99A-BLR-101",
+        "title": "2 BHK Apartment in Electronic City Phase 1",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Electronic City",
+        "price_inr": 4600000,
+        "price_display": "₹46 Lakh",
+        "bhk": 2,
+        "area_sqft": 1080,
+        "bathrooms": 2,
+        "washroom_notes": "Compact standard washrooms (5x7 ft) with basic ceramic fittings.",
+        "balconies": 1,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "security",
+          "lift",
+          "power backup",
+          "parking"
+        ],
+        "highlights": [
+          "Budget friendly",
+          "Ready to move"
+        ],
+        "description": "Affordable 2 BHK flat in Electronic City near Wipro Gate with compact bathrooms and open parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-electronic-city-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-102",
+        "title": "2 BHK Spacious Flat in Whitefield with Oversized Washrooms",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Whitefield",
+        "price_inr": 5400000,
+        "price_display": "₹54 Lakh",
+        "bhk": 2,
+        "area_sqft": 1240,
+        "bathrooms": 2,
+        "washroom_notes": "Extra-large 8x10 ft master washroom and 7x8 ft guest washroom with separate glass shower cubicles and vanity.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "lift",
+          "security",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Best value in Whitefield",
+          "Cross ventilation"
+        ],
+        "description": "Well-ventilated 2 BHK apartment featuring unusually spacious washrooms with glass shower enclosures, modular kitchen, and covered parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-whitefield-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-103",
+        "title": "1 BHK Studio Apartment in Marathahalli",
+        "transaction_type": "buy",
+        "property_type": "studio",
+        "city": "Bangalore",
+        "locality": "Marathahalli",
+        "price_inr": 3800000,
+        "price_display": "₹38 Lakh",
+        "bhk": 1,
+        "area_sqft": 680,
+        "bathrooms": 1,
+        "washroom_notes": "Spacious attached washroom (7x9 ft) with modern Kohler fittings and wet/dry separation.",
+        "balconies": 1,
+        "furnishing": "furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "power backup",
+          "gym"
+        ],
+        "highlights": [
+          "Cheapest option with large washroom",
+          "Near IT corridor"
+        ],
+        "description": "Compact 1 BHK studio with an oversized luxury-style washroom, wet/dry glass partition, and full furnishing.",
+        "url": "https://www.99acres.com/1-bhk-flats-in-marathahalli-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-104",
+        "title": "3 BHK Corner Residence in Indiranagar",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Indiranagar",
+        "price_inr": 18500000,
+        "price_display": "₹1.85 Cr",
+        "bhk": 3,
+        "area_sqft": 1850,
+        "bathrooms": 3,
+        "washroom_notes": "Three large attached washrooms (8x11 ft master bath with bathtub + twin vanity).",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "gym",
+          "security",
+          "lift",
+          "power backup",
+          "near metro"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good sunlight",
+          "Walking distance to Indiranagar Metro"
+        ],
+        "description": "Bright corner 3 BHK with abundant natural light, cross ventilation, modular kitchen, and three spacious bathrooms.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-indiranagar-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-105",
+        "title": "2 BHK Furnished Flat for Rent in Koramangala 4th Block",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Koramangala",
+        "price_inr": 42000,
+        "price_display": "₹42,000/month",
+        "bhk": 2,
+        "area_sqft": 1200,
+        "bathrooms": 2,
+        "washroom_notes": "Two spacious washrooms (7x9 ft) with geysers and exhaust ventilation.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift",
+          "pet friendly"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Quiet tree-lined street"
+        ],
+        "description": "Fully furnished 2 BHK in Koramangala 4th Block with modular kitchen, spacious bathrooms, and quiet residential surroundings.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-koramangala-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-201",
+        "title": "2 BHK Sea-Breeze Apartment in Andheri West",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Andheri",
+        "price_inr": 21500000,
+        "price_display": "₹2.15 Cr",
+        "bhk": 2,
+        "area_sqft": 960,
+        "bathrooms": 2,
+        "washroom_notes": "Standard Mumbai-sized washrooms (5x6.5 ft).",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "near metro",
+          "gym"
+        ],
+        "highlights": [
+          "Near DN Nagar Metro",
+          "Gated society"
+        ],
+        "description": "Well-maintained 2 BHK in Andheri West close to metro and schools.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-andheri-west-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-202",
+        "title": "2 BHK Luxury-Bath Residence in Powai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Powai",
+        "price_inr": 19500000,
+        "price_display": "₹1.95 Cr",
+        "bhk": 2,
+        "area_sqft": 1120,
+        "bathrooms": 2,
+        "washroom_notes": "Unusually large master washroom (8x10 ft) with marble finish and walk-in shower.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "swimming pool",
+          "gym",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Park facing",
+          "Lake view"
+        ],
+        "description": "Park-facing 2 BHK in Hiranandani Powai with oversized marble washrooms, modular kitchen, and full club amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-powai-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-DEL-251",
+        "title": "3 BHK Builder Floor in Saket, South Delhi",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Delhi",
+        "locality": "Saket",
+        "price_inr": 22500000,
+        "price_display": "₹2.25 Cr",
+        "bhk": 3,
+        "area_sqft": 1800,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9 ft) with Jaguar fittings and geysers.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Near Saket Metro",
+          "Large washrooms",
+          "Park facing"
+        ],
+        "description": "Newly built 3 BHK floor in Saket facing a neighborhood park with wide balconies and spacious washrooms.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-saket-delhi-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-NOI-301",
+        "title": "2 BHK Budget Apartment in Noida Sector 62",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Noida",
+        "locality": "Sector 62",
+        "price_inr": 4900000,
+        "price_display": "₹49 Lakh",
+        "bhk": 2,
+        "area_sqft": 1150,
+        "bathrooms": 2,
+        "washroom_notes": "Large washrooms (7.5x9 ft) with anti-skid tiles and separate dry area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "parking",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Affordable",
+          "5 min from Sector 62 Metro"
+        ],
+        "description": "Value-for-money 2 BHK in Noida Sector 62 featuring spacious washrooms, good sunlight, and metro connectivity.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-sector-62-noida-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-GUR-401",
+        "title": "3 BHK Independent Floor in DLF Phase 4, Gurgaon",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Gurgaon",
+        "locality": "DLF Phase",
+        "price_inr": 24000000,
+        "price_display": "₹2.40 Cr",
+        "bhk": 3,
+        "area_sqft": 2100,
+        "bathrooms": 3,
+        "washroom_notes": "Three expansive designer washrooms (9x11 ft) with jacuzzi in master suite.",
+        "balconies": 3,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "park facing"
+        ],
+        "highlights": [
+          "Huge washrooms",
+          "Quiet lane",
+          "Modular kitchen"
+        ],
+        "description": "Builder floor in DLF Phase 4 with expansive designer bathrooms, Italian marble flooring, and 2 covered car parks.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-dlf-phase-4-gurgaon-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-501",
+        "title": "2 BHK Apartment for Rent in Baner, Pune",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Baner",
+        "price_inr": 26000,
+        "price_display": "₹26,000/month",
+        "bhk": 2,
+        "area_sqft": 1100,
+        "bathrooms": 2,
+        "washroom_notes": "Generous 7x9 ft washrooms with solar water heater.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "gated community"
+        ],
+        "highlights": [
+          "Cheapest 2 BHK rent with spacious washrooms",
+          "Gated community"
+        ],
+        "description": "Well-kept 2 BHK for rent in Baner with spacious washrooms, modular kitchen, and full society amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-baner-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-502",
+        "title": "2 BHK Semi-Furnished Flat in Wakad, Pune",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Wakad",
+        "price_inr": 5900000,
+        "price_display": "₹59 Lakh",
+        "bhk": 2,
+        "area_sqft": 1090,
+        "bathrooms": 2,
+        "washroom_notes": "Well-planned 7x8.5 ft washrooms with exhaust and dry balcony.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "covered parking",
+          "security",
+          "lift",
+          "gated community"
+        ],
+        "highlights": [
+          "Under 60 Lakh",
+          "Near Hinjewadi IT Park"
+        ],
+        "description": "Semi-furnished 2 BHK in Wakad close to IT hub with modular kitchen and spacious bathrooms.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-wakad-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-HYD-601",
+        "title": "3 BHK High-Rise Flat in Gachibowli, Hyderabad",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Hyderabad",
+        "locality": "Gachibowli",
+        "price_inr": 11500000,
+        "price_display": "₹1.15 Cr",
+        "bhk": 3,
+        "area_sqft": 1720,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9.5 ft) with Grohe sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "power backup",
+          "gated community"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good ventilation",
+          "Near Financial District"
+        ],
+        "description": "East-facing 3 BHK in Gachibowli with spacious washrooms, wide balconies, and clubhouse access.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-gachibowli-hyderabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-CHE-701",
+        "title": "2 BHK Apartment in OMR Thoraipakkam, Chennai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Chennai",
+        "locality": "Thoraipakkam",
+        "price_inr": 5600000,
+        "price_display": "₹56 Lakh",
+        "bhk": 2,
+        "area_sqft": 1140,
+        "bathrooms": 2,
+        "washroom_notes": "Large ventilated washrooms (7x9 ft) with wet/dry partition.",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift"
+        ],
+        "highlights": [
+          "Near IT Corridor",
+          "Good sunlight"
+        ],
+        "description": "Bright 2 BHK apartment on OMR with spacious bathrooms and covered car parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-thoraipakkam-chennai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-JAI-801",
+        "title": "3 BHK Pet-Friendly Independent House for Rent in Vaishali Nagar, Jaipur",
+        "transaction_type": "rent",
+        "property_type": "independent_house",
+        "city": "Jaipur",
+        "locality": "Vaishali Nagar",
+        "price_inr": 31000,
+        "price_display": "₹31,000/month",
+        "bhk": 3,
+        "area_sqft": 1650,
+        "bathrooms": 3,
+        "washroom_notes": "Three large washrooms (8x9 ft) with natural ventilation.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "pet friendly",
+          "covered parking",
+          "security",
+          "balcony"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Private lawn"
+        ],
+        "description": "Spacious 3 BHK independent house in Vaishali Nagar, Jaipur with balcony, private lawn, and pet-friendly policy.",
+        "url": "https://www.99acres.com/3-bhk-independent-house-for-rent-in-vaishali-nagar-jaipur-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-AMD-901",
+        "title": "4 BHK Villa with Garden in Bopal, Ahmedabad",
+        "transaction_type": "buy",
+        "property_type": "villa",
+        "city": "Ahmedabad",
+        "locality": "Bopal",
+        "price_inr": 16500000,
+        "price_display": "₹1.65 Cr",
+        "bhk": 4,
+        "area_sqft": 2600,
+        "bathrooms": 4,
+        "washroom_notes": "Four oversized washrooms (8x10 ft) with walk-in shower and dressing area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "garden",
+          "covered parking",
+          "security",
+          "gated community",
+          "gym"
+        ],
+        "highlights": [
+          "Private garden",
+          "4 large washrooms",
+          "Gated villa society"
+        ],
+        "description": "Luxury 4 BHK villa in Bopal with landscaped private garden, 4 spacious washrooms, and modular kitchen.",
+        "url": "https://www.99acres.com/4-bhk-villa-in-bopal-ahmedabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-KOL-951",
+        "title": "2 BHK Apartment in New Town, Kolkata",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Kolkata",
+        "locality": "New Town",
+        "price_inr": 4400000,
+        "price_display": "₹44 Lakh",
+        "bhk": 2,
+        "area_sqft": 1020,
+        "bathrooms": 2,
+        "washroom_notes": "Spacious 7x8.5 ft washrooms with modern sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "near metro",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Affordable",
+          "Near New Town Metro"
+        ],
+        "description": "2 BHK flat in New Town Action Area II close to metro with spacious washrooms and good ventilation.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-new-town-kolkata-ffid",
+        "source": "catalog_fallback"
+      }
+    ]
+  },
+  "3c246551082f78be": {
+    "timestamp": 1798025314.197842,
+    "source": "catalog_fallback",
+    "listings": [
+      {
+        "property_id": "99A-BLR-101",
+        "title": "2 BHK Apartment in Electronic City Phase 1",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Electronic City",
+        "price_inr": 4600000,
+        "price_display": "₹46 Lakh",
+        "bhk": 2,
+        "area_sqft": 1080,
+        "bathrooms": 2,
+        "washroom_notes": "Compact standard washrooms (5x7 ft) with basic ceramic fittings.",
+        "balconies": 1,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "security",
+          "lift",
+          "power backup",
+          "parking"
+        ],
+        "highlights": [
+          "Budget friendly",
+          "Ready to move"
+        ],
+        "description": "Affordable 2 BHK flat in Electronic City near Wipro Gate with compact bathrooms and open parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-electronic-city-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-102",
+        "title": "2 BHK Spacious Flat in Whitefield with Oversized Washrooms",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Whitefield",
+        "price_inr": 5400000,
+        "price_display": "₹54 Lakh",
+        "bhk": 2,
+        "area_sqft": 1240,
+        "bathrooms": 2,
+        "washroom_notes": "Extra-large 8x10 ft master washroom and 7x8 ft guest washroom with separate glass shower cubicles and vanity.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "lift",
+          "security",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Best value in Whitefield",
+          "Cross ventilation"
+        ],
+        "description": "Well-ventilated 2 BHK apartment featuring unusually spacious washrooms with glass shower enclosures, modular kitchen, and covered parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-whitefield-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-103",
+        "title": "1 BHK Studio Apartment in Marathahalli",
+        "transaction_type": "buy",
+        "property_type": "studio",
+        "city": "Bangalore",
+        "locality": "Marathahalli",
+        "price_inr": 3800000,
+        "price_display": "₹38 Lakh",
+        "bhk": 1,
+        "area_sqft": 680,
+        "bathrooms": 1,
+        "washroom_notes": "Spacious attached washroom (7x9 ft) with modern Kohler fittings and wet/dry separation.",
+        "balconies": 1,
+        "furnishing": "furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "power backup",
+          "gym"
+        ],
+        "highlights": [
+          "Cheapest option with large washroom",
+          "Near IT corridor"
+        ],
+        "description": "Compact 1 BHK studio with an oversized luxury-style washroom, wet/dry glass partition, and full furnishing.",
+        "url": "https://www.99acres.com/1-bhk-flats-in-marathahalli-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-104",
+        "title": "3 BHK Corner Residence in Indiranagar",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Indiranagar",
+        "price_inr": 18500000,
+        "price_display": "₹1.85 Cr",
+        "bhk": 3,
+        "area_sqft": 1850,
+        "bathrooms": 3,
+        "washroom_notes": "Three large attached washrooms (8x11 ft master bath with bathtub + twin vanity).",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "gym",
+          "security",
+          "lift",
+          "power backup",
+          "near metro"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good sunlight",
+          "Walking distance to Indiranagar Metro"
+        ],
+        "description": "Bright corner 3 BHK with abundant natural light, cross ventilation, modular kitchen, and three spacious bathrooms.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-indiranagar-bangalore-east-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-BLR-105",
+        "title": "2 BHK Furnished Flat for Rent in Koramangala 4th Block",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Bangalore",
+        "locality": "Koramangala",
+        "price_inr": 42000,
+        "price_display": "₹42,000/month",
+        "bhk": 2,
+        "area_sqft": 1200,
+        "bathrooms": 2,
+        "washroom_notes": "Two spacious washrooms (7x9 ft) with geysers and exhaust ventilation.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift",
+          "pet friendly"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Quiet tree-lined street"
+        ],
+        "description": "Fully furnished 2 BHK in Koramangala 4th Block with modular kitchen, spacious bathrooms, and quiet residential surroundings.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-koramangala-bangalore-south-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-201",
+        "title": "2 BHK Sea-Breeze Apartment in Andheri West",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Andheri",
+        "price_inr": 21500000,
+        "price_display": "₹2.15 Cr",
+        "bhk": 2,
+        "area_sqft": 960,
+        "bathrooms": 2,
+        "washroom_notes": "Standard Mumbai-sized washrooms (5x6.5 ft).",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "lift",
+          "security",
+          "near metro",
+          "gym"
+        ],
+        "highlights": [
+          "Near DN Nagar Metro",
+          "Gated society"
+        ],
+        "description": "Well-maintained 2 BHK in Andheri West close to metro and schools.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-andheri-west-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-MUM-202",
+        "title": "2 BHK Luxury-Bath Residence in Powai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Mumbai",
+        "locality": "Powai",
+        "price_inr": 19500000,
+        "price_display": "₹1.95 Cr",
+        "bhk": 2,
+        "area_sqft": 1120,
+        "bathrooms": 2,
+        "washroom_notes": "Unusually large master washroom (8x10 ft) with marble finish and walk-in shower.",
+        "balconies": 2,
+        "furnishing": "furnished",
+        "amenities": [
+          "swimming pool",
+          "gym",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Park facing",
+          "Lake view"
+        ],
+        "description": "Park-facing 2 BHK in Hiranandani Powai with oversized marble washrooms, modular kitchen, and full club amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-powai-mumbai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-DEL-251",
+        "title": "3 BHK Builder Floor in Saket, South Delhi",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Delhi",
+        "locality": "Saket",
+        "price_inr": 22500000,
+        "price_display": "₹2.25 Cr",
+        "bhk": 3,
+        "area_sqft": 1800,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9 ft) with Jaguar fittings and geysers.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "covered parking",
+          "security",
+          "park facing"
+        ],
+        "highlights": [
+          "Near Saket Metro",
+          "Large washrooms",
+          "Park facing"
+        ],
+        "description": "Newly built 3 BHK floor in Saket facing a neighborhood park with wide balconies and spacious washrooms.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-saket-delhi-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-NOI-301",
+        "title": "2 BHK Budget Apartment in Noida Sector 62",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Noida",
+        "locality": "Sector 62",
+        "price_inr": 4900000,
+        "price_display": "₹49 Lakh",
+        "bhk": 2,
+        "area_sqft": 1150,
+        "bathrooms": 2,
+        "washroom_notes": "Large washrooms (7.5x9 ft) with anti-skid tiles and separate dry area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "near metro",
+          "parking",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Affordable",
+          "5 min from Sector 62 Metro"
+        ],
+        "description": "Value-for-money 2 BHK in Noida Sector 62 featuring spacious washrooms, good sunlight, and metro connectivity.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-sector-62-noida-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-GUR-401",
+        "title": "3 BHK Independent Floor in DLF Phase 4, Gurgaon",
+        "transaction_type": "buy",
+        "property_type": "independent_house",
+        "city": "Gurgaon",
+        "locality": "DLF Phase",
+        "price_inr": 24000000,
+        "price_display": "₹2.40 Cr",
+        "bhk": 3,
+        "area_sqft": 2100,
+        "bathrooms": 3,
+        "washroom_notes": "Three expansive designer washrooms (9x11 ft) with jacuzzi in master suite.",
+        "balconies": 3,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "park facing"
+        ],
+        "highlights": [
+          "Huge washrooms",
+          "Quiet lane",
+          "Modular kitchen"
+        ],
+        "description": "Builder floor in DLF Phase 4 with expansive designer bathrooms, Italian marble flooring, and 2 covered car parks.",
+        "url": "https://www.99acres.com/3-bhk-independent-builder-floor-in-dlf-phase-4-gurgaon-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-501",
+        "title": "2 BHK Apartment for Rent in Baner, Pune",
+        "transaction_type": "rent",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Baner",
+        "price_inr": 26000,
+        "price_display": "₹26,000/month",
+        "bhk": 2,
+        "area_sqft": 1100,
+        "bathrooms": 2,
+        "washroom_notes": "Generous 7x9 ft washrooms with solar water heater.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "gated community"
+        ],
+        "highlights": [
+          "Cheapest 2 BHK rent with spacious washrooms",
+          "Gated community"
+        ],
+        "description": "Well-kept 2 BHK for rent in Baner with spacious washrooms, modular kitchen, and full society amenities.",
+        "url": "https://www.99acres.com/2-bhk-flats-for-rent-in-baner-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-PUN-502",
+        "title": "2 BHK Semi-Furnished Flat in Wakad, Pune",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Pune",
+        "locality": "Wakad",
+        "price_inr": 5900000,
+        "price_display": "₹59 Lakh",
+        "bhk": 2,
+        "area_sqft": 1090,
+        "bathrooms": 2,
+        "washroom_notes": "Well-planned 7x8.5 ft washrooms with exhaust and dry balcony.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "gym",
+          "covered parking",
+          "security",
+          "lift",
+          "gated community"
+        ],
+        "highlights": [
+          "Under 60 Lakh",
+          "Near Hinjewadi IT Park"
+        ],
+        "description": "Semi-furnished 2 BHK in Wakad close to IT hub with modular kitchen and spacious bathrooms.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-wakad-pune-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-HYD-601",
+        "title": "3 BHK High-Rise Flat in Gachibowli, Hyderabad",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Hyderabad",
+        "locality": "Gachibowli",
+        "price_inr": 11500000,
+        "price_display": "₹1.15 Cr",
+        "bhk": 3,
+        "area_sqft": 1720,
+        "bathrooms": 3,
+        "washroom_notes": "Three spacious washrooms (7.5x9.5 ft) with Grohe sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "gym",
+          "swimming pool",
+          "covered parking",
+          "security",
+          "power backup",
+          "gated community"
+        ],
+        "highlights": [
+          "Large washrooms",
+          "Good ventilation",
+          "Near Financial District"
+        ],
+        "description": "East-facing 3 BHK in Gachibowli with spacious washrooms, wide balconies, and clubhouse access.",
+        "url": "https://www.99acres.com/3-bhk-flats-in-gachibowli-hyderabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-CHE-701",
+        "title": "2 BHK Apartment in OMR Thoraipakkam, Chennai",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Chennai",
+        "locality": "Thoraipakkam",
+        "price_inr": 5600000,
+        "price_display": "₹56 Lakh",
+        "bhk": 2,
+        "area_sqft": 1140,
+        "bathrooms": 2,
+        "washroom_notes": "Large ventilated washrooms (7x9 ft) with wet/dry partition.",
+        "balconies": 1,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "covered parking",
+          "security",
+          "power backup",
+          "lift"
+        ],
+        "highlights": [
+          "Near IT Corridor",
+          "Good sunlight"
+        ],
+        "description": "Bright 2 BHK apartment on OMR with spacious bathrooms and covered car parking.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-thoraipakkam-chennai-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-JAI-801",
+        "title": "3 BHK Pet-Friendly Independent House for Rent in Vaishali Nagar, Jaipur",
+        "transaction_type": "rent",
+        "property_type": "independent_house",
+        "city": "Jaipur",
+        "locality": "Vaishali Nagar",
+        "price_inr": 31000,
+        "price_display": "₹31,000/month",
+        "bhk": 3,
+        "area_sqft": 1650,
+        "bathrooms": 3,
+        "washroom_notes": "Three large washrooms (8x9 ft) with natural ventilation.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "pet friendly",
+          "covered parking",
+          "security",
+          "balcony"
+        ],
+        "highlights": [
+          "Pet friendly",
+          "Large washrooms",
+          "Private lawn"
+        ],
+        "description": "Spacious 3 BHK independent house in Vaishali Nagar, Jaipur with balcony, private lawn, and pet-friendly policy.",
+        "url": "https://www.99acres.com/3-bhk-independent-house-for-rent-in-vaishali-nagar-jaipur-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-AMD-901",
+        "title": "4 BHK Villa with Garden in Bopal, Ahmedabad",
+        "transaction_type": "buy",
+        "property_type": "villa",
+        "city": "Ahmedabad",
+        "locality": "Bopal",
+        "price_inr": 16500000,
+        "price_display": "₹1.65 Cr",
+        "bhk": 4,
+        "area_sqft": 2600,
+        "bathrooms": 4,
+        "washroom_notes": "Four oversized washrooms (8x10 ft) with walk-in shower and dressing area.",
+        "balconies": 2,
+        "furnishing": "semi-furnished",
+        "amenities": [
+          "garden",
+          "covered parking",
+          "security",
+          "gated community",
+          "gym"
+        ],
+        "highlights": [
+          "Private garden",
+          "4 large washrooms",
+          "Gated villa society"
+        ],
+        "description": "Luxury 4 BHK villa in Bopal with landscaped private garden, 4 spacious washrooms, and modular kitchen.",
+        "url": "https://www.99acres.com/4-bhk-villa-in-bopal-ahmedabad-ffid",
+        "source": "catalog_fallback"
+      },
+      {
+        "property_id": "99A-KOL-951",
+        "title": "2 BHK Apartment in New Town, Kolkata",
+        "transaction_type": "buy",
+        "property_type": "apartment",
+        "city": "Kolkata",
+        "locality": "New Town",
+        "price_inr": 4400000,
+        "price_display": "₹44 Lakh",
+        "bhk": 2,
+        "area_sqft": 1020,
+        "bathrooms": 2,
+        "washroom_notes": "Spacious 7x8.5 ft washrooms with modern sanitaryware.",
+        "balconies": 2,
+        "furnishing": "unfurnished",
+        "amenities": [
+          "near metro",
+          "security",
+          "lift",
+          "power backup"
+        ],
+        "highlights": [
+          "Affordable",
+          "Near New Town Metro"
+        ],
+        "description": "2 BHK flat in New Town Action Area II close to metro with spacious washrooms and good ventilation.",
+        "url": "https://www.99acres.com/2-bhk-flats-in-new-town-kolkata-ffid",
+        "source": "catalog_fallback"
+      }
+    ]
+  }
+}

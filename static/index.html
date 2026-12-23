@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>99acres AI Property Advisor</title>
+  <style>
+    :root {
+      --bg: #faf6f0;
+      --header-bg: #fffdf9;
+      --panel: #ffffff;
+      --user-bubble: #c2410c;
+      --border: #e7ddd0;
+      --text: #292524;
+      --muted: #78716c;
+      --accent: #ea580c;
+      --accent-soft: #ffedd5;
+      --green: #15803d;
+      --green-soft: #dcfce7;
+      --red: #b91c1c;
+      --red-soft: #fee2e2;
+      --shadow: 0 2px 10px rgba(120, 80, 40, 0.06);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    header {
+      padding: 14px 22px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--header-bg);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.08rem;
+      color: #9a3412;
+      letter-spacing: -0.01em;
+    }
+    header span { font-size: 0.8rem; color: var(--muted); }
+    .mode-toggle { display: flex; gap: 6px; }
+    .mode-btn {
+      padding: 6px 13px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--panel);
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+    .mode-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .chips {
+      padding: 10px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+      background: #f5efe6;
+    }
+    .chip {
+      font-size: 0.78rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--panel);
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .chip:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: #9a3412;
+    }
+    #chat {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .msg {
+      max-width: 820px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      line-height: 1.55;
+      font-size: 0.93rem;
+      box-shadow: var(--shadow);
+    }
+    .msg.user {
+      align-self: flex-end;
+      background: var(--user-bubble);
+      color: #ffffff;
+      border-bottom-right-radius: 4px;
+      white-space: pre-wrap;
+    }
+    .msg.agent {
+      align-self: flex-start;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-bottom-left-radius: 4px;
+    }
+    .msg.blocked {
+      border-color: #fca5a5;
+      background: #fffafa;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .badge.ok { background: var(--green-soft); color: var(--green); }
+    .badge.blocked { background: var(--red-soft); color: var(--red); }
+    .md-body p { margin: 0 0 8px 0; }
+    .md-body p:last-child { margin-bottom: 0; }
+    .md-body ul, .md-body ol { margin: 6px 0 10px 0; padding-left: 20px; }
+    .md-body li { margin: 4px 0; }
+    .md-body h1, .md-body h2, .md-body h3 {
+      margin: 10px 0 6px 0;
+      color: #9a3412;
+      font-size: 0.98rem;
+    }
+    .md-body a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    .md-body a:hover { text-decoration: underline; }
+    .md-body code {
+      background: #f5efe6;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.85em;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .card {
+      background: #fffbf5;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 13px;
+      font-size: 0.82rem;
+    }
+    .card h4 { margin: 0 0 4px 0; font-size: 0.89rem; color: #9a3412; }
+    .card p { margin: 4px 0; color: var(--muted); }
+    .card a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .card a:hover { text-decoration: underline; }
+    details {
+      margin-top: 10px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    details summary { cursor: pointer; font-weight: 500; }
+    details pre {
+      background: #f5efe6;
+      padding: 10px;
+      border-radius: 8px;
+      overflow-x: auto;
+      color: #44403c;
+      border: 1px solid var(--border);
+    }
+    form {
+      display: flex;
+      gap: 10px;
+      padding: 14px 22px;
+      border-top: 1px solid var(--border);
+      background: var(--header-bg);
+    }
+    textarea {
+      flex: 1;
+      resize: none;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      padding: 10px 13px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      min-height: 44px;
+      max-height: 140px;
+    }
+    textarea:focus { outline: 2px solid #fdba74; border-color: var(--accent); }
+    button[type="submit"] {
+      padding: 0 20px;
+      border-radius: 10px;
+      border: none;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button[type="submit"]:hover { background: #c2410c; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>99acres AI Property Advisor</h1>
+      <span>Warm Consultative Search &bull; Unstructured &amp; Structured &bull; Guardrails Active</span>
+    </div>
+    <div class="mode-toggle">
+      <button id="btn-reset" class="mode-btn" type="button" title="Clear conversation and filters">New Search</button>
+      <button id="btn-unstructured" class="mode-btn active" type="button">Unstructured Chat</button>
+      <button id="btn-structured" class="mode-btn" type="button">Structured JSON</button>
+    </div>
+  </header>
+
+  <div id="active-bar" class="chips" style="display:none; background:#fff7ed; color:#9a3412; font-size:0.8rem;">
+    <strong>Active Preferences:</strong> <span id="active-summary"></span>
+  </div>
+
+  <div class="chips">
+    <button class="chip" data-mode="unstructured" data-q="I want the cheapest option which has large washrooms too">Cheapest + large washrooms</button>
+    <button class="chip" data-mode="unstructured" data-q="pet friendly house for rent with balcony under 35k in Jaipur">Rent in Jaipur &lt; 35k</button>
+    <button class="chip" data-mode="unstructured" data-q="2bhk semi furnished around 60L in Pune">2BHK Pune ~60L</button>
+    <button class="chip" data-mode="structured" data-q='{"transaction_type":"buy","city":"Kolkata","bhk":2,"amenities":["near metro"]}'>Structured: Kolkata 2BHK</button>
+    <button class="chip" data-mode="unstructured" data-q="What is the capital of France?">Test Guardrail (Off-topic)</button>
+  </div>
+
+  <div id="chat">
+    <div class="msg agent">
+      <div class="badge ok">Ready to Help</div>
+      <div class="md-body"><p>Welcome! Tell me what kind of home you're looking for on <strong>99acres.com</strong> (budget, city, washroom size, amenities), or switch to <strong>Structured JSON</strong> mode for exact filters.</p></div>
+    </div>
+  </div>
+
+  <form id="chat-form">
+    <textarea id="input" rows="2" placeholder="e.g. I want the cheapest option which has large washrooms too"></textarea>
+    <button type="submit">Send</button>
+  </form>
+
+  <script>
+    let mode = "unstructured";
+    let activeQuery = null;
+    const history = [];
+    const chat = document.getElementById("chat");
+    const input = document.getElementById("input");
+    const btnUn = document.getElementById("btn-unstructured");
+    const btnSt = document.getElementById("btn-structured");
+    const btnReset = document.getElementById("btn-reset");
+    const activeBar = document.getElementById("active-bar");
+    const activeSummary = document.getElementById("active-summary");
+
+    function updateActiveBar(q) {
+      if (!q) {
+        activeBar.style.display = "none";
+        activeSummary.textContent = "";
+        return;
+      }
+      const parts = [];
+      if (q.transaction_type) parts.push(q.transaction_type.toUpperCase());
+      if (q.bhk) parts.push(q.bhk + " BHK");
+      if (q.city) parts.push(q.city);
+      if (q.locality) parts.push(q.locality);
+      if (q.budget_max) parts.push("Max ₹" + q.budget_max.toLocaleString("en-IN"));
+      if (q.sort_by && q.sort_by !== "relevance") parts.push("Sort: " + q.sort_by);
+      if (q.soft_preferences && q.soft_preferences.length) parts.push("Prefs: " + q.soft_preferences.join(", "));
+      if (q.amenities && q.amenities.length) parts.push("Amenities: " + q.amenities.join(", "));
+      activeSummary.textContent = parts.join(" | ") || "General search";
+      activeBar.style.display = "flex";
+    }
+
+    btnReset.onclick = () => {
+      activeQuery = null;
+      history.length = 0;
+      updateActiveBar(null);
+      chat.innerHTML = `<div class="msg agent"><div class="badge ok">New Search</div><div class="md-body"><p>Context cleared! Tell me what you're looking for on <strong>99acres.com</strong>.</p></div></div>`;
+    };
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderInlineMarkdown(text) {
+      let out = escapeHtml(text);
+      out = out.replace(/`([^`]+)`/g, "<code>$1</code>");
+      out = out.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+      out = out.replace(/\*([^*]+)\*/g, "<em>$1</em>");
+      out = out.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+      out = out.replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
+      return out;
+    }
+
+    function renderMarkdown(md) {
+      const lines = (md || "").split(/\r?\n/);
+      let html = "";
+      let inUl = false;
+      let inOl = false;
+
+      const closeLists = () => {
+        if (inUl) { html += "</ul>"; inUl = false; }
+        if (inOl) { html += "</ol>"; inOl = false; }
+      };
+
+      for (const line of lines) {
+        const trimmed = line.trim();
+        if (!trimmed) {
+          closeLists();
+          continue;
+        }
+        const hMatch = trimmed.match(/^(#{1,3})\s+(.+)$/);
+        if (hMatch) {
+          closeLists();
+          const lvl = hMatch[1].length;
+          html += `<h${lvl}>${renderInlineMarkdown(hMatch[2])}</h${lvl}>`;
+          continue;
+        }
+        const ulMatch = trimmed.match(/^[-*]\s+(.+)$/);
+        if (ulMatch) {
+          if (inOl) { html += "</ol>"; inOl = false; }
+          if (!inUl) { html += "<ul>"; inUl = true; }
+          html += `<li>${renderInlineMarkdown(ulMatch[1])}</li>`;
+          continue;
+        }
+        const olMatch = trimmed.match(/^\d+\.\s+(.+)$/);
+        if (olMatch) {
+          if (inUl) { html += "</ul>"; inUl = false; }
+          if (!inOl) { html += "<ol>"; inOl = true; }
+          html += `<li>${renderInlineMarkdown(olMatch[1])}</li>`;
+          continue;
+        }
+        closeLists();
+        html += `<p>${renderInlineMarkdown(trimmed)}</p>`;
+      }
+      closeLists();
+      return html;
+    }
+
+    function setMode(next) {
+      mode = next;
+      btnUn.classList.toggle("active", mode === "unstructured");
+      btnSt.classList.toggle("active", mode === "structured");
+      input.placeholder = mode === "unstructured"
+        ? "e.g. I want the cheapest option which has large washrooms too"
+        : '{"transaction_type":"buy","city":"Bangalore","bhk":2,"budget_max":6000000,"soft_preferences":["large washrooms"],"sort_by":"price_asc"}';
+    }
+
+    btnUn.onclick = () => setMode("unstructured");
+    btnSt.onclick = () => setMode("structured");
+
+    document.querySelectorAll(".chip").forEach(chip => {
+      chip.onclick = () => {
+        setMode(chip.dataset.mode);
+        input.value = chip.dataset.q;
+        document.getElementById("chat-form").requestSubmit();
+      };
+    });
+
+    input.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.shiftKey) {
+        e.preventDefault();
+        document.getElementById("chat-form").requestSubmit();
+      }
+    });
+
+    function addUserMsg(text) {
+      const div = document.createElement("div");
+      div.className = "msg user";
+      div.textContent = text;
+      chat.appendChild(div);
+      chat.scrollTop = chat.scrollHeight;
+    }
+
+    function addAgentMsg(data) {
+      const div = document.createElement("div");
+      div.className = "msg agent" + (data.guardrail_triggered ? " blocked" : "");
+
+      const badge = document.createElement("div");
+      badge.className = "badge " + (data.guardrail_triggered ? "blocked" : "ok");
+      badge.textContent = data.guardrail_triggered
+        ? "Guardrail Triggered (" + data.trace.guardrail.stage + ")"
+        : "Source: " + data.trace.retrieval_source;
+      div.appendChild(badge);
+
+      const body = document.createElement("div");
+      body.className = "md-body";
+      body.innerHTML = renderMarkdown(data.reply);
+      div.appendChild(body);
+
+      if (data.recommendations && data.recommendations.length > 0) {
+        const cards = document.createElement("div");
+        cards.className = "cards";
+        data.recommendations.forEach(rec => {
+          const l = rec.listing;
+          const card = document.createElement("div");
+          card.className = "card";
+          card.innerHTML = `
+            <h4>${escapeHtml(l.title)}</h4>
+            <p><strong>${escapeHtml(l.price_display)}</strong> &bull; ${l.bhk} BHK &bull; ${l.area_sqft} sq.ft &bull; ${l.bathrooms} Bath</p>
+            <p>${escapeHtml(l.city)} (${escapeHtml(l.locality)})</p>
+            <p><em>${escapeHtml(l.washroom_notes)}</em></p>
+            <a href="${escapeHtml(l.url)}" target="_blank" rel="noopener">View on 99acres &rarr;</a>
+          `;
+          cards.appendChild(card);
+        });
+        div.appendChild(cards);
+      }
+
+      const details = document.createElement("details");
+      details.innerHTML = `<summary>Decision Trace</summary><pre>${escapeHtml(JSON.stringify(data.trace, null, 2))}</pre>`;
+      div.appendChild(details);
+
+      chat.appendChild(div);
+      chat.scrollTop = chat.scrollHeight;
+    }
+
+    document.getElementById("chat-form").onsubmit = async (e) => {
+      e.preventDefault();
+      const raw = input.value.trim();
+      if (!raw) return;
+      input.value = "";
+      addUserMsg(raw);
+
+      let payload;
+      if (mode === "structured") {
+        try {
+          payload = { structured: JSON.parse(raw), history: history.slice(-6), previous_query: activeQuery };
+        } catch (err) {
+          addAgentMsg({
+            guardrail_triggered: true,
+            reply: "Invalid JSON syntax in Structured mode.",
+            recommendations: [],
+            trace: { guardrail: { stage: "client_json_parse" } }
+          });
+          return;
+        }
+      } else {
+        payload = { query: raw, history: history.slice(-6), previous_query: activeQuery };
+      }
+
+      const res = await fetch("/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json();
+      addAgentMsg(data);
+
+      if (!data.guardrail_triggered && data.trace && data.trace.parsed_query) {
+        activeQuery = data.trace.parsed_query;
+        updateActiveBar(activeQuery);
+      }
+      history.push({ role: "user", content: raw });
+      history.push({ role: "assistant", content: data.reply });
+    };
+  </script>
+</body>
+</html>

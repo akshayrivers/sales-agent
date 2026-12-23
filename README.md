@@ -123,4 +123,16 @@ cp .env.example .env
 # Start Web Chat UI + FastAPI server (http://127.0.0.1:8000)
 .venv/bin/uvicorn api:app --reload
 ```
+
+### Deploy to Vercel
+
+1. Install Vercel CLI (`npm i -g vercel`) or connect this repo in the Vercel dashboard.
+2. Add environment variables in Vercel Project Settings (or via CLI):
+   - `GROQ_API_KEY`
+   - `SCRAPINGBEE_API_KEY` (optional, for ScrapingBee fallback)
+3. Deploy:
+   ```bash
+   vercel --prod
+   ```
+   (`vercel.json` routes all requests to `api.py`, `requirements.txt` installs dependencies, and `ListingCache` automatically uses `/tmp/.cache/` in Vercel's serverless environment.)
 # sales-agent
